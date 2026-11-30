@@ -39,3 +39,31 @@ def locate(test):
         raise LookupError(f"{test['name']}: {'not found' if not hits else 'found in ' + str(same_repo)}")
     test['repo'], test['file'], test['line'] = same_repo[0]
     return test
+
+
+def locate_code(fn):
+    """Fills fn['line'] for a code location from the source, like locate does
+    for tests: a .go entry by its func name ("Recv.Name" or "Name", anything
+    after a space is a note), any other file by its 'anchor' text. Entries with
+    neither keep their line. Raises LookupError when the code is gone."""
+    path = os.path.join(RT, fn['file'])
+    if not os.path.exists(path):
+        raise LookupError(f"{fn['name']}: {fn['file']} does not exist")
+    lines = open(path, encoding='utf-8', errors='replace').read().split('\n')
+    if fn.get('anchor'):
+        hits = [n + 1 for n, l in enumerate(lines) if fn['anchor'] in l]
+    elif fn['file'].endswith('.go'):
+        ref = fn['name'].split(' ', 1)[0]
+        recv, _, name = ref.rpartition('.')
+        pat = re.compile(r'^func\s+(\([^)]*\b' + re.escape(recv) + r'\)\s*)?' + re.escape(name) + r'\b' if recv
+                         else r'^func\s+(\([^)]*\)\s*)?' + re.escape(name) + r'\b')
+        hits = [n + 1 for n, l in enumerate(lines) if pat.match(l)]
+        if not hits:  # a var, const or type rather than a func
+            pat = re.compile(r'^\s*(var|const|type)?\s*' + re.escape(name) + r'\b')
+            hits = [n + 1 for n, l in enumerate(lines) if pat.match(l)]
+    else:
+        return fn
+    if len(hits) != 1:
+        raise LookupError(f"{fn['name']} in {fn['file']}: {'not found' if not hits else 'found at lines ' + str(hits)}")
+    fn['line'] = hits[0]
+    return fn

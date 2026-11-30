@@ -1,7 +1,7 @@
 import json, re, os, sys, html, subprocess, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mm
-from testloc import locate
+from testloc import locate, locate_code
 from needs import NEEDS
 HERE = os.path.dirname(os.path.abspath(__file__))
 RT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
@@ -74,7 +74,7 @@ for st in stories:
         c, x = cov[a], acs[a]
         items.append(dict(ac=a, story=st['s'], issue=st['id'], title=x['title'], text=x['text'], mm=mm.AC.get(a, ''),
             status=c['status'], how=c.get('how_mm', ''), gap=c.get('gap_mm', ''), note=c.get('note_en', ''),
-            functions=c.get('functions', []), needs=NEEDS.get(a, []),
+            functions=[locate_code(dict(f)) for f in c.get('functions', [])], needs=NEEDS.get(a, []),
             tests=[dict(locate(dict(t)), state=tstate(t.get('name', ''))) for t in c.get('tests', [])]))
 
 missing_needs = [i['ac'] for i in items if i['status'] != 'covered' and not i['needs']]

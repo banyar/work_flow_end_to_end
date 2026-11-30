@@ -7,7 +7,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 60,
-    "name": "OLT Status Offline"
+    "name": "OLT Status Offline",
+    "anchor": "\"name\": \"OLT Status Offline\""
    },
    {
     "repo": "noc_automation",
@@ -62,7 +63,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 146,
-    "name": "ONU On/Off Status"
+    "name": "ONU On/Off Status",
+    "anchor": "\"name\": \"ONU On/Off\""
    },
    {
     "repo": "noc_automation",
@@ -110,7 +112,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 160,
-    "name": "Port Loss Status"
+    "name": "Port Loss Status",
+    "anchor": "\"name\": \"Port Loss\""
    },
    {
     "repo": "noc_automation",
@@ -158,7 +161,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 174,
-    "name": "BIP8 Error"
+    "name": "BIP8 Error",
+    "anchor": "\"name\": \"BIP8 Error\""
    },
    {
     "repo": "noc_automation",
@@ -206,7 +210,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 188,
-    "name": "Line Profile Mismatch"
+    "name": "Line Profile Mismatch",
+    "anchor": "\"name\": \"Line Profile Mismatch\""
    },
    {
     "repo": "noc_automation",
@@ -254,7 +259,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 202,
-    "name": "ONU Phase State Not Working: EPC Outage"
+    "name": "ONU Phase State Not Working: EPC Outage",
+    "anchor": "\"name\": \"EPC Outage\""
    },
    {
     "repo": "noc_automation",
@@ -308,13 +314,15 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 78,
-    "name": "CA1 Status Broken"
+    "name": "CA1 Status Broken",
+    "anchor": "\"name\": \"CA1 Status Broken\""
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 112,
-    "name": "Uplink Status Broken"
+    "name": "Uplink Status Broken",
+    "anchor": "\"name\": \"Uplink Status Broken\""
    },
    {
     "repo": "noc_automation",
@@ -376,13 +384,15 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 95,
-    "name": "CA1 Status Low Signal"
+    "name": "CA1 Status Low Signal",
+    "anchor": "\"name\": \"CA1 Status Low Signal\""
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 129,
-    "name": "Uplink Status Low Signal"
+    "name": "Uplink Status Low Signal",
+    "anchor": "\"name\": \"Uplink Status Low Signal\""
    },
    {
     "repo": "noc_automation",
@@ -444,7 +454,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 225,
-    "name": "ONU Phase State Not Working: ONU Down"
+    "name": "ONU Phase State Not Working: ONU Down",
+    "anchor": "\"name\": \"ONU Down\""
    },
    {
     "repo": "noc_automation",
@@ -505,7 +516,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 250,
-    "name": "ONU Phase State Working: ONU Low Dbm"
+    "name": "ONU Phase State Working: ONU Low Dbm",
+    "anchor": "\"name\": \"ONU Low Dbm\""
    },
    {
     "repo": "noc_automation",
@@ -560,7 +572,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 275,
-    "name": "ONU Phase State Working: Swap ONU"
+    "name": "ONU Phase State Working: Swap ONU",
+    "anchor": "\"name\": \"Swap ONU\""
    },
    {
     "repo": "noc_automation",
@@ -615,7 +628,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 301,
-    "name": "ONU Phase State Working: CPE Down"
+    "name": "ONU Phase State Working: CPE Down",
+    "anchor": "\"name\": \"ONU Down\""
    },
    {
     "repo": "noc_automation",
@@ -657,7 +671,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/category_type_workflow.json",
     "line": 41,
-    "name": "Remote Resolve within days with Local Service ID"
+    "name": "Remote Resolve within days with Local Service ID",
+    "anchor": "\"name\": \"Remote Resolve within 14 days\""
    },
    {
     "repo": "noc_automation",
@@ -669,7 +684,7 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/workflow_engine_service.go",
     "line": 336,
-    "name": "findMatchingTransactionIndex"
+    "name": "matchingTransactionTimes"
    },
    {
     "repo": "noc_automation",
@@ -682,6 +697,12 @@
     "file": "rtdatacore/pkg/driven/rtdb/transaction_repository.go",
     "line": 135,
     "name": "TransactionRepository.GetTxnGroupByTicketIDs"
+   },
+   {
+    "repo": "noc_automation",
+    "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/workflow_engine_service.go",
+    "line": 0,
+    "name": "anyWithin"
    }
   ],
   "tests": [
@@ -697,12 +718,19 @@
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
     "line": 284,
     "name": "TestRules_RemoteResolveHistory",
-    "asserts": "fake RT DB: looks up the Local Service ID with a 14-day window; marker must come before the Customer-ONU category change"
+    "asserts": "fake RT DB: looks up the Local Service ID with a 14-day window; the Remote Resolve marker and the Customer-ONU category change must fall within 2s of each other (one RT update, any order); separate updates do not match"
+   },
+   {
+    "repo": "noc_automation",
+    "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/workflow_engine_history_match_test.go",
+    "line": 0,
+    "name": "TestMatchingTransactionTimes_RemoteResolveWithin14Days",
+    "asserts": "the real \"Remote Resolve within 14 days\" clause: fields of one update in any order or across a second boundary match; Root Cause changed away from Remote Resolve, or a category change outside 2s, do not"
    }
   ],
-  "how_mm": "historical_ticket_match rule: Local Service ID တူတဲ့ ticket တွေရဲ့ 14 ရက်အတွင်း transaction တွေထဲမှာ Root Cause/Service Root Cause = Remote Resolve ပြီးမှ Root Cause Category = Customer-ONU ဖြစ်ခဲ့ရင် NOC (Customer-CPE) ကို ပို့ပါတယ်။ Query က rtdatacore ထဲက SQL (DATE_SUB NOW INTERVAL 14 DAY) ပါ။",
+  "how_mm": "historical_ticket_match rule: Local Service ID တူတဲ့ ticket တွေရဲ့ 14 ရက်အတွင်း transaction တွေထဲမှာ Root Cause/Service Root Cause = Remote Resolve နဲ့ Root Cause Category = Customer-ONU ပြောင်းတာ update တစ်ခုတည်းမှာ (2 စက္ကန့်အတွင်း၊ အစဉ်မရွေး) ဖြစ်ခဲ့ရင် NOC (Customer-CPE) ကို ပို့ပါတယ်။ Query က rtdatacore ထဲက SQL (DATE_SUB NOW INTERVAL 14 DAY) ပါ။",
   "gap_mm": "",
-  "note_en": "Rule + RT history lookup exist; no unit test of the matching logic or 14-day window; only a no-assert live-DB test in rtdatacore."
+  "note_en": "Rule + RT history lookup exist; the matching logic (2s window, any order) and the 14-day lookup have unit tests."
  },
  {
   "ac": "AC25",
@@ -712,7 +740,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/category_type_workflow.json",
     "line": 85,
-    "name": "Program CustomField includes + Reseller"
+    "name": "Program CustomField includes + Reseller",
+    "anchor": "\"name\": \"Program CustomField includes + Reseller\""
    },
    {
     "repo": "noc_automation",
@@ -754,7 +783,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/category_type_workflow.json",
     "line": 115,
-    "name": "Ticket Problem CustomField Customer Feedback"
+    "name": "Ticket Problem CustomField Customer Feedback",
+    "anchor": "\"name\": \"Ticket Problem CustomField - Customer Feedback\""
    },
    {
     "repo": "noc_automation",
@@ -796,7 +826,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/category_type_workflow.json",
     "line": 100,
-    "name": "Ticket Problem CustomField Churn AI"
+    "name": "Ticket Problem CustomField Churn AI",
+    "anchor": "\"name\": \"Ticket Problem CustomField - Churn AI\""
    },
    {
     "repo": "noc_automation",
@@ -887,7 +918,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/category_type_workflow.json",
     "line": 130,
-    "name": "Tag CustomField Night Check or Android Box"
+    "name": "Tag CustomField Night Check or Android Box",
+    "anchor": "\"name\": \"Tag CustomField - {Tag}\""
    },
    {
     "repo": "noc_automation",
@@ -936,7 +968,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/category_type_workflow.json",
     "line": 148,
-    "name": "Root Cause Custom Field"
+    "name": "Root Cause Custom Field",
+    "anchor": "\"name\": \"Root Cause Custom Field - {RootCause}\""
    },
    {
     "repo": "noc_automation",
@@ -985,7 +1018,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/category_type_workflow.json",
     "line": 166,
-    "name": "Plan Start Date (Within Days)"
+    "name": "Plan Start Date (Within Days)",
+    "anchor": "\"name\": \"Plan Start Date Within 30 Days\""
    },
    {
     "repo": "noc_automation",
@@ -1041,13 +1075,15 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/category_type_workflow.json",
     "line": 182,
-    "name": "Abnormal Usage (Under 1GB in last 24 hr)"
+    "name": "Abnormal Usage (Under 1GB in last 24 hr)",
+    "anchor": "\"name\": \"Abnormal Usage (Under 1GB in last 24 hr)\""
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/category_type_workflow.json",
     "line": 5,
-    "name": "IsUsageOverGB mapping (api_error_enabled)"
+    "name": "IsUsageOverGB mapping (api_error_enabled)",
+    "anchor": "\"IsUsageOverGB\": {"
    },
    {
     "repo": "noc_automation",

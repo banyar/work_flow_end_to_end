@@ -13,7 +13,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/main.json",
     "line": 75,
-    "name": "ticket_eligible_criterias.rules[Service Type eligible]"
+    "name": "ticket_eligible_criterias.rules[Service Type eligible]",
+    "anchor": "\"name\": \"Service Type eligible\""
    },
    {
     "repo": "noc_automation",
@@ -70,7 +71,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/main.json",
     "line": 65,
-    "name": "ticket_eligible_criterias.rules[OPI Site Code empty]"
+    "name": "ticket_eligible_criterias.rules[OPI Site Code empty]",
+    "anchor": "\"name\": \"OPI Site Code empty\""
    }
   ],
   "tests": [
@@ -106,7 +108,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/main.json",
     "line": 47,
-    "name": "ticket_eligible_criterias.rules[CPE & Local Service ID included]"
+    "name": "ticket_eligible_criterias.rules[CPE & Local Service ID included]",
+    "anchor": "\"name\": \"CPE & Local Service ID included\""
    },
    {
     "repo": "noc_automation",
@@ -149,7 +152,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/main.json",
     "line": 91,
-    "name": "ticket_eligible_criterias.rules[Ticket Status eligible]"
+    "name": "ticket_eligible_criterias.rules[Ticket Status eligible]",
+    "anchor": "\"name\": \"Ticket Status eligible\""
    },
    {
     "repo": "noc_automation",
@@ -406,7 +410,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/category_type_workflow.json",
     "line": 27,
-    "name": "final_action"
+    "name": "final_action",
+    "anchor": "\"final_action\": {"
    },
    {
     "repo": "noc_automation",
@@ -461,13 +466,15 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/main.json",
     "line": 4,
-    "name": "workflows (network_good_workflow before category_type_workflow)"
+    "name": "workflows (network_good_workflow before category_type_workflow)",
+    "anchor": "\"workflows\": {"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/network_good_workflow.json",
     "line": 58,
-    "name": "decision_rules (no final_action)"
+    "name": "decision_rules (no final_action)",
+    "anchor": "\"decision_rules\": ["
    }
   ],
   "tests": [
@@ -712,7 +719,8 @@
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/workflow_engine_configs/main.json",
     "line": 40,
-    "name": "ticket_eligible_criterias.already_processed.time_window_within (24 hours)"
+    "name": "ticket_eligible_criterias.already_processed.time_window_within (24 hours)",
+    "anchor": "\"already_processed\": {"
    },
    {
     "repo": "rtdatacore",
@@ -750,7 +758,7 @@
     "asserts": "ERR_ALREADY_PROCESSED -> 202 without run_id and the pipeline is not started"
    }
   ],
-  "how_mm": "Request ရောက်တာနဲ့ CheckTicket က ပြီးခဲ့တဲ့ 24 နာရီအတွင်း ပြီးဆုံးခဲ့တဲ့ run (NOT_ELIGIBLE, ALREADY_PROCESSED မဟုတ်) ရှိမရှိ DB မှာ ရှာတယ်။ ရှိရင် skip လုပ်ပြီး run_id မပေးဘူး။",
+  "how_mm": "Request ရောက်တာနဲ့ CheckTicket က ပြီးခဲ့တဲ့ 24 နာရီအတွင်း ပြီးဆုံးခဲ့တဲ့ run (NOT_ELIGIBLE, ALREADY_PROCESSED, API_UNREACHABLE မဟုတ်) ရှိမရှိ DB မှာ ရှာတယ်။ ရှိရင် skip လုပ်ပြီး run_id မပေးဘူး။",
   "gap_mm": "",
   "note_en": "Covered; the window counts from completed_at of any finished run except NOT_ELIGIBLE/ALREADY_PROCESSED (so FAILED/CPE_NOT_FOUND runs also block for 24 h)."
  },

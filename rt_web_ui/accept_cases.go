@@ -122,7 +122,9 @@ var caseDefs = map[string]caseDef{
 	"ACT-08": {title: "Read ပြီး write မတိုင်ခင် ပြောင်း", known: kMissing, skip: skipFault + " (RT precondition)"},
 	"ACT-09": {title: "BCS ငြင်း (401) vs မရ (503)", known: kMissing, run: caseACT09, minutes: 5},
 	"ACT-10": {title: "Marker နဲ့ ဆင်တဲ့ comment", known: kOK, run: caseACT10, minutes: 4},
-	"ACT-11": {title: "Terminal run အတွက် duplicate event", known: kOK, skip: "Kafka message ထပ်ပို့ဖို့ producer လို"},
+	"ACT-11": {title: "Terminal run အတွက် duplicate event", known: kPartial, skip: "Kafka message ထပ်ပို့ဖို့ producer လို",
+		covered: "TestTransitionPipelineRun_Guard, TestCrash_SweeperFirst_RtutilSkips",
+		gap:     "rtutil က ပြီးပြီးသား run ရဲ့ event ကို ငြင်းပြီး ticket ကို မထိပါ (leaveFinishedRun)။ ဒါပေမဲ့ test က ငြင်းတယ် ဆိုတာကိုပဲ စစ်ပါတယ်။ ProcessTicket ကို ပြီးပြီးသား run နဲ့ ခေါ်ရင် RT PUT 0 ခု၊ BCS call 0 ခု ဖြစ်ကြောင်း စစ်တဲ့ test မရှိသေးပါ။"},
 
 	// 4. Stale work
 	"STALE-01": {title: "Sweeper ပိတ်ပြီး worker ပြန်လာ", known: kPartial, skip: skipFault},
@@ -152,7 +154,8 @@ var caseDefs = map[string]caseDef{
 	"OPS-05": {title: "Lease ကျော်", known: kLater, skip: skipU},
 	"OPS-06": {title: "Publish sweeper batch (20 · 45)", known: kOK, run: caseOPS06, minutes: 4},
 	"OPS-07": {title: "Round / time budget", known: kPartial, skip: "Slow query / close failure inject လို", covered: "round/time budget unit tests"},
-	"OPS-08": {title: "ပိတ်ခါနီး recheck", known: kOK, skip: skipFault, covered: "close recheck tests"},
+	"OPS-08": {title: "ပိတ်ခါနီး recheck", known: kPartial, skip: skipFault, covered: "TestPipelineRunRepository_TransitionStateIf, TestCrash_SweeperFirst_RtutilSkips",
+		gap: "Sweeper က ပိတ်ခါနီးမှာ run ရဲ့ state ကိုပဲ ပြန်စစ်ပါတယ် (TransitionStateIf)။ State မပြောင်းဘဲ deadline (updated_at) ပဲ ပြန်တိုးသွားရင် ပြန်မစစ်ဘဲ ပိတ်ပါတယ်။"},
 	"OPS-09": {title: "updated_at writer စည်းမျဉ်း", known: kPartial, skip: "Writer စာရင်း review (document)"},
 	"OPS-10": {title: "State re-entry deadline", known: kLater, skip: skipU},
 	"OPS-11": {title: "BCS poll တန်းစီ", known: kPartial, skip: "Peppermint နှေး/မရ အခြေအနေ mock မှာ မရှိ"},
@@ -162,7 +165,8 @@ var caseDefs = map[string]caseDef{
 	"OPS-15": {title: "Sweeper ရပ် → alert", known: kMissing, skip: "Alert မရှိ (log ပဲ)"},
 
 	// 7. V2
-	"V2-01": {title: "Rule တွေ API မှာ", known: kOK, run: caseV201, minutes: 3},
+	"V2-01": {title: "Rule တွေ API မှာ", known: kPartial, run: caseV201, minutes: 3,
+		gap: "NOC queue မဟုတ်ရင် not eligible ဆိုတဲ့ rule ကို API က မစစ်ပါ။ Queue မှားတဲ့ ticket က CONSUMED ထိ ရောက်ပြီး rtutil က RT ticket ကို ပြောင်းနိုင်ပါတယ်။ ကျန်တဲ့ rule ၅ ခု (CPE ID၊ Local Service ID၊ OPI Site Code၊ Service Type၊ Ticket Status) ကိုတော့ API က စစ်ပါတယ်။"},
 	"V2-02": {title: "Disposition ခွဲပြ (admitted / active / cooldown)", known: kPartial, run: caseV202, minutes: 1},
 	"V2-03": {title: "Report မဖွင့်ဘဲ background sync", known: kMissing, skip: skipV},
 	"V2-04": {title: "Uncertain Redis record", known: kPartial, skip: skipV, covered: "FailedAPIRequestSync_AlreadyProcessed"},

@@ -4,7 +4,7 @@
 import json, os, re, sys, subprocess, datetime, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from qa_map import M
-from testloc import locate
+from testloc import locate, locate_code
 from scenario_mm import S as SCEN_MM
 HERE = os.path.dirname(os.path.abspath(__file__))
 RT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
@@ -73,7 +73,7 @@ for i, r in enumerate(d['rows']):
     fns = []
     for a in m['acs']:
         for f in cov[a].get('functions', []):
-            if (f['file'], f['name']) not in [(x['file'], x['name']) for x in fns]: fns.append(f)
+            if (f['file'], f['name']) not in [(x['file'], x['name']) for x in fns]: fns.append(locate_code(dict(f)))
     group = ' '.join(r['Test Item'].split())
     scen = ' '.join(l.strip() for l in r['Test Scenario'].split('\n') if l.strip())
     if scen not in SCEN_MM: sys.exit(f'row {i}: no Burmese scenario in scenario_mm.py for: {scen}')
