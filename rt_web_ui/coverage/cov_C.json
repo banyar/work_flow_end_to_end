@@ -38,9 +38,16 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC12 OLT offline",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
+   },
+   {
+    "repo": "rtutil",
+    "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
+    "name": "TestProcessTicket_StatusPerDecision",
+    "asserts": "status, as rtutil sets it for every routing decision (AC36): a New ticket moves to In_Progress, In_Progress / ReOpen keep their status (RT HTTP fake)",
+    "line": 136
    }
   ],
   "how_mm": "network_good_workflow ရဲ့ ပထမ rule က OLTStatus == \"offline\" ဆိုရင် NOC queue၊ Access Network-Active / Infra-Access OLT၊ status In Progress၊ Site Down comment ပေးပါတယ်။ olt.status ကို lowercase ပြောင်းပြီးမှ စစ်ပါတယ်။",
@@ -49,7 +56,7 @@
  },
  {
   "ac": "AC15",
-  "status": "covered",
+  "status": "partial",
   "functions": [
    {
     "repo": "noc_automation",
@@ -86,18 +93,18 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC15 ONU on/off",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
    }
   ],
   "how_mm": "IsOnuOnOff (Node-RED onu.is_onu_on_off) true ဖြစ်ရင် NOC queue၊ Customer Site / Customer-ONU နဲ့ \"over 20 times\" comment ပေးပါတယ်။",
-  "gap_mm": "Threshold (>20, 12 နာရီ, -27~-8 dBm, 1 GB) ကို Node-RED က ဆုံးဖြတ်ပြီး flag ပို့လို့ ဒီ repo မှာ flag → route ကိုပဲ စစ်ထားပါတယ်။",
-  "note_en": "Flag-based rule (IS_TRUE on is_onu_on_off); >20 threshold lives in Node-RED; no unit test."
+  "gap_mm": "\"3 ရက် ပျမ်းမျှ > 20\" threshold ကို Node-RED က တွက်ပြီး noc_automation ဆီ flag (true/false) ပဲ ပို့တယ် (normalize_response.go)။ ဒီ repo ၄ ခုထဲက ဘယ် test ကမှ threshold ကို မစစ်ဘူး — Node-RED ဘက် test ဒါမှမဟုတ် \"Node-RED က တာဝန်ယူ\" ဆိုတဲ့ PO note လိုတယ်။",
+  "note_en": "The threshold is computed in Node-RED, which sends noc_automation only the result flag (normalize_response.go); no test in these four repos checks it. Needs a Node-RED-side test or a PO note that Node-RED owns it."
  },
  {
   "ac": "AC16",
-  "status": "covered",
+  "status": "partial",
   "functions": [
    {
     "repo": "noc_automation",
@@ -134,18 +141,18 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC16 port loss",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
    }
   ],
   "how_mm": "IsPortLoss true ဖြစ်ရင် NOC queue၊ Customer Site / Customer-ONU နဲ့ PortLoss over 20 comment ပေးပါတယ်။",
-  "gap_mm": "Threshold (>20, 12 နာရီ, -27~-8 dBm, 1 GB) ကို Node-RED က ဆုံးဖြတ်ပြီး flag ပို့လို့ ဒီ repo မှာ flag → route ကိုပဲ စစ်ထားပါတယ်။",
-  "note_en": "Flag-based rule (is_port_loss); >20 threshold in Node-RED; no unit test."
+  "gap_mm": "\"3 ရက် ပျမ်းမျှ > 20\" threshold ကို Node-RED က တွက်ပြီး noc_automation ဆီ flag (true/false) ပဲ ပို့တယ် (normalize_response.go)။ ဒီ repo ၄ ခုထဲက ဘယ် test ကမှ threshold ကို မစစ်ဘူး — Node-RED ဘက် test ဒါမှမဟုတ် \"Node-RED က တာဝန်ယူ\" ဆိုတဲ့ PO note လိုတယ်။",
+  "note_en": "The threshold is computed in Node-RED, which sends noc_automation only the result flag (normalize_response.go); no test in these four repos checks it. Needs a Node-RED-side test or a PO note that Node-RED owns it."
  },
  {
   "ac": "AC17",
-  "status": "covered",
+  "status": "partial",
   "functions": [
    {
     "repo": "noc_automation",
@@ -182,18 +189,18 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC17 BIP8 errors",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
    }
   ],
   "how_mm": "IsBIP8Error true ဖြစ်ရင် NOC queue၊ Customer Site / Customer-ONU နဲ့ BIP8 over 20 comment ပေးပါတယ်။",
-  "gap_mm": "Threshold (>20, 12 နာရီ, -27~-8 dBm, 1 GB) ကို Node-RED က ဆုံးဖြတ်ပြီး flag ပို့လို့ ဒီ repo မှာ flag → route ကိုပဲ စစ်ထားပါတယ်။",
-  "note_en": "Flag-based rule (is_bip8_error); >20 threshold in Node-RED; no unit test."
+  "gap_mm": "\"3 ရက် ပျမ်းမျှ > 20\" threshold ကို Node-RED က တွက်ပြီး noc_automation ဆီ flag (true/false) ပဲ ပို့တယ် (normalize_response.go)။ ဒီ repo ၄ ခုထဲက ဘယ် test ကမှ threshold ကို မစစ်ဘူး — Node-RED ဘက် test ဒါမှမဟုတ် \"Node-RED က တာဝန်ယူ\" ဆိုတဲ့ PO note လိုတယ်။",
+  "note_en": "The threshold is computed in Node-RED, which sends noc_automation only the result flag (normalize_response.go); no test in these four repos checks it. Needs a Node-RED-side test or a PO note that Node-RED owns it."
  },
  {
   "ac": "AC18",
-  "status": "covered",
+  "status": "partial",
   "functions": [
    {
     "repo": "noc_automation",
@@ -230,18 +237,18 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC18 line profile mismatch",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
    }
   ],
   "how_mm": "Node-RED ရဲ့ onu.profile.is_line_profile_mismatch true ဖြစ်ရင် NOC queue၊ Customer Site / Customer-CPE နဲ့ plan wrong comment ပေးပါတယ်။",
-  "gap_mm": "Threshold (>20, 12 နာရီ, -27~-8 dBm, 1 GB) ကို Node-RED က ဆုံးဖြတ်ပြီး flag ပို့လို့ ဒီ repo မှာ flag → route ကိုပဲ စစ်ထားပါတယ်။",
-  "note_en": "Flag-based rule; value list and match type not in this code; no unit test."
+  "gap_mm": "Line profile စာရင်း (NO_INTERNET, SUSPEND, MN_Default_3.00Mbps, ဗလာ, N/A) ကို Node-RED က တွက်ပြီး noc_automation ဆီ flag (true/false) ပဲ ပို့တယ် (normalize_response.go)။ ဒီ repo ၄ ခုထဲက ဘယ် test ကမှ threshold ကို မစစ်ဘူး — Node-RED ဘက် test ဒါမှမဟုတ် \"Node-RED က တာဝန်ယူ\" ဆိုတဲ့ PO note လိုတယ်။",
+  "note_en": "The threshold is computed in Node-RED, which sends noc_automation only the result flag (normalize_response.go); no test in these four repos checks it. Needs a Node-RED-side test or a PO note that Node-RED owns it."
  },
  {
   "ac": "AC19",
-  "status": "covered",
+  "status": "partial",
   "functions": [
    {
     "repo": "noc_automation",
@@ -284,14 +291,14 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC19 EPC outage",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
    }
   ],
   "how_mm": "ONUState != \"working\" နဲ့ IsEpcOutage true ဖြစ်ရင် NOC queue၊ Customer Site / Customer-ONU နဲ့ \"under 12 hours\" comment ပေးပါတယ်။",
-  "gap_mm": "Threshold (>20, 12 နာရီ, -27~-8 dBm, 1 GB) ကို Node-RED က ဆုံးဖြတ်ပြီး flag ပို့လို့ ဒီ repo မှာ flag → route ကိုပဲ စစ်ထားပါတယ်။",
-  "note_en": "AND rule (not working + is_epc_outage); 12h computed in Node-RED; no unit test."
+  "gap_mm": "\"12 နာရီအောက်\" last seen ကို Node-RED က တွက်ပြီး noc_automation ဆီ flag (true/false) ပဲ ပို့တယ် (normalize_response.go)။ ဒီ repo ၄ ခုထဲက ဘယ် test ကမှ threshold ကို မစစ်ဘူး — Node-RED ဘက် test ဒါမှမဟုတ် \"Node-RED က တာဝန်ယူ\" ဆိုတဲ့ PO note လိုတယ်။",
+  "note_en": "The threshold is computed in Node-RED, which sends noc_automation only the result flag (normalize_response.go); no test in these four repos checks it. Needs a Node-RED-side test or a PO note that Node-RED owns it."
  },
  {
   "ac": "AC13",
@@ -338,16 +345,23 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC13 CA1 broken",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC13 uplink broken",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
+   },
+   {
+    "repo": "rtutil",
+    "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
+    "name": "TestProcessTicket_StatusPerDecision",
+    "asserts": "status, as rtutil sets it for every routing decision (AC36): a New ticket moves to In_Progress, In_Progress / ReOpen keep their status (RT HTTP fake)",
+    "line": 136
    }
   ],
   "how_mm": "CA1Status သို့မဟုတ် UplinkStatus == \"broken\" ဆိုရင် Passive-Infra queue၊ Access Network-Passive / Infra-Access Splitter၊ status In Progress နဲ့ down-area comment ပေးပါတယ်။ Rule နှစ်ခု သီးခြားရှိပါတယ်။",
@@ -399,16 +413,23 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC14 CA1 low signal",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC14 uplink low signal",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
+   },
+   {
+    "repo": "rtutil",
+    "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
+    "name": "TestProcessTicket_StatusPerDecision",
+    "asserts": "status, as rtutil sets it for every routing decision (AC36): a New ticket moves to In_Progress, In_Progress / ReOpen keep their status (RT HTTP fake)",
+    "line": 136
    }
   ],
   "how_mm": "CA1Status သို့မဟုတ် UplinkStatus == \"low signal\" ဆိုရင် Passive-Infra queue၊ status In Progress နဲ့ high-dBm comment ပေးပါတယ်။",
@@ -417,7 +438,7 @@
  },
  {
   "ac": "AC20",
-  "status": "covered",
+  "status": "partial",
   "functions": [
    {
     "repo": "noc_automation",
@@ -460,18 +481,25 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC20 ONU down",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
+   },
+   {
+    "repo": "rtutil",
+    "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
+    "name": "TestProcessTicket_StatusPerDecision",
+    "asserts": "status, as rtutil sets it for every routing decision (AC36): a New ticket moves to In_Progress, In_Progress / ReOpen keep their status (RT HTTP fake)",
+    "line": 136
    }
   ],
   "how_mm": "ONUState != \"working\" နဲ့ IsEpcOutage false ဆိုရင် LANOps queue၊ status In Progress၊ ticket_problem No Internet Connection နဲ့ \"over 12 hours\" comment ပေးပါတယ်။",
-  "gap_mm": "Threshold (>20, 12 နာရီ, -27~-8 dBm, 1 GB) ကို Node-RED က ဆုံးဖြတ်ပြီး flag ပို့လို့ ဒီ repo မှာ flag → route ကိုပဲ စစ်ထားပါတယ်။",
-  "note_en": "AND rule (not working + !is_epc_outage) to LANOps; no unit test; empty phase_state also routes here; status not applied by rtutil."
+  "gap_mm": "\"12 နာရီကျော်\" last seen ကို Node-RED က တွက်ပြီး noc_automation ဆီ flag (true/false) ပဲ ပို့တယ် (normalize_response.go)။ ဒီ repo ၄ ခုထဲက ဘယ် test ကမှ threshold ကို မစစ်ဘူး — Node-RED ဘက် test ဒါမှမဟုတ် \"Node-RED က တာဝန်ယူ\" ဆိုတဲ့ PO note လိုတယ်။",
+  "note_en": "The threshold is computed in Node-RED, which sends noc_automation only the result flag (normalize_response.go); no test in these four repos checks it. Needs a Node-RED-side test or a PO note that Node-RED owns it."
  },
  {
   "ac": "AC21",
-  "status": "covered",
+  "status": "partial",
   "functions": [
    {
     "repo": "noc_automation",
@@ -508,18 +536,25 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC21 low dBm",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
+   },
+   {
+    "repo": "rtutil",
+    "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
+    "name": "TestProcessTicket_StatusPerDecision",
+    "asserts": "status, as rtutil sets it for every routing decision (AC36): a New ticket moves to In_Progress, In_Progress / ReOpen keep their status (RT HTTP fake)",
+    "line": 136
    }
   ],
   "how_mm": "ONUState == \"working\" နဲ့ IsLowDbm true ဆိုရင် LANOps queue၊ status In Progress၊ Unstable Connection နဲ့ -27 to -8 dBm comment ပေးပါတယ်။",
-  "gap_mm": "Threshold (>20, 12 နာရီ, -27~-8 dBm, 1 GB) ကို Node-RED က ဆုံးဖြတ်ပြီး flag ပို့လို့ ဒီ repo မှာ flag → route ကိုပဲ စစ်ထားပါတယ်။",
-  "note_en": "Flag rule (is_low_dbm); dBm range not checked in Go; no unit test; status not applied by rtutil."
+  "gap_mm": "rx power \"-27 မှ -8 dBm အပြင်\" ကို Node-RED က တွက်ပြီး noc_automation ဆီ flag (true/false) ပဲ ပို့တယ် (normalize_response.go)။ ဒီ repo ၄ ခုထဲက ဘယ် test ကမှ threshold ကို မစစ်ဘူး — Node-RED ဘက် test ဒါမှမဟုတ် \"Node-RED က တာဝန်ယူ\" ဆိုတဲ့ PO note လိုတယ်။",
+  "note_en": "The threshold is computed in Node-RED, which sends noc_automation only the result flag (normalize_response.go); no test in these four repos checks it. Needs a Node-RED-side test or a PO note that Node-RED owns it."
  },
  {
   "ac": "AC22",
-  "status": "covered",
+  "status": "partial",
   "functions": [
    {
     "repo": "noc_automation",
@@ -556,14 +591,21 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC22 swap ONU",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
+   },
+   {
+    "repo": "rtutil",
+    "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
+    "name": "TestProcessTicket_StatusPerDecision",
+    "asserts": "status, as rtutil sets it for every routing decision (AC36): a New ticket moves to In_Progress, In_Progress / ReOpen keep their status (RT HTTP fake)",
+    "line": 136
    }
   ],
   "how_mm": "ONUState == \"working\" နဲ့ IsSwapOnu true ဆိုရင် LANOps queue၊ status In Progress၊ root_cause Swap ONU နဲ့ TX/Bias/Voltage/Temperature comment ပေးပါတယ်။",
-  "gap_mm": "Threshold (>20, 12 နာရီ, -27~-8 dBm, 1 GB) ကို Node-RED က ဆုံးဖြတ်ပြီး flag ပို့လို့ ဒီ repo မှာ flag → route ကိုပဲ စစ်ထားပါတယ်။",
-  "note_en": "Flag rule (is_swap_onu) to LANOps; ranges in Node-RED; no unit test; status not applied by rtutil."
+  "gap_mm": "TX power / bias / voltage / temperature range ကို Node-RED က တွက်ပြီး noc_automation ဆီ flag (true/false) ပဲ ပို့တယ် (normalize_response.go)။ ဒီ repo ၄ ခုထဲက ဘယ် test ကမှ threshold ကို မစစ်ဘူး — Node-RED ဘက် test ဒါမှမဟုတ် \"Node-RED က တာဝန်ယူ\" ဆိုတဲ့ PO note လိုတယ်။",
+  "note_en": "The threshold is computed in Node-RED, which sends noc_automation only the result flag (normalize_response.go); no test in these four repos checks it. Needs a Node-RED-side test or a PO note that Node-RED owns it."
  },
  {
   "ac": "AC23",
@@ -598,7 +640,7 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules/AC23 ONU up, CPE down",
     "asserts": "real config: queue, status, SAI, RCC, ticket_problem, root_cause, comment; not remote resolved; no history lookup"
    }
@@ -646,23 +688,16 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 238,
+    "line": 237,
     "name": "TestRules_CategoryRules/AC24 remote resolved within 14 days",
     "asserts": "real config with a good network: queue, SAI, RCC, comment (placeholders filled), no status, not remote resolved"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 285,
+    "line": 284,
     "name": "TestRules_RemoteResolveHistory",
     "asserts": "fake RT DB: looks up the Local Service ID with a 14-day window; marker must come before the Customer-ONU category change"
-   },
-   {
-    "repo": "rtdatacore",
-    "file": "rtdatacore/tests/transaction_test.go",
-    "line": 11,
-    "name": "TestGetTxnGroupByTicketIDs",
-    "asserts": "Live MySQL integration test; only prints the result, asserts nothing"
    }
   ],
   "how_mm": "historical_ticket_match rule: Local Service ID တူတဲ့ ticket တွေရဲ့ 14 ရက်အတွင်း transaction တွေထဲမှာ Root Cause/Service Root Cause = Remote Resolve ပြီးမှ Root Cause Category = Customer-ONU ဖြစ်ခဲ့ရင် NOC (Customer-CPE) ကို ပို့ပါတယ်။ Query က rtdatacore ထဲက SQL (DATE_SUB NOW INTERVAL 14 DAY) ပါ။",
@@ -702,7 +737,7 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 238,
+    "line": 237,
     "name": "TestRules_CategoryRules/AC25 reseller",
     "asserts": "real config with a good network: queue, SAI, RCC, comment (placeholders filled), no status, not remote resolved"
    }
@@ -744,7 +779,7 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 238,
+    "line": 237,
     "name": "TestRules_CategoryRules/AC26 customer feedback",
     "asserts": "real config with a good network: queue, SAI, RCC, comment (placeholders filled), no status, not remote resolved"
    }
@@ -786,7 +821,7 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 238,
+    "line": 237,
     "name": "TestRules_CategoryRules/AC27 churn AI",
     "asserts": "real config with a good network: queue, SAI, RCC, comment (placeholders filled), no status, not remote resolved"
    }
@@ -828,7 +863,7 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 510,
+    "line": 565,
     "name": "TestRules_ProtectedTicketProblem",
     "asserts": "Churn AI, Customer Feedback, Installation Error are sent as empty ticket_problem; other values are overwritten"
    },
@@ -877,14 +912,14 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 238,
+    "line": 237,
     "name": "TestRules_CategoryRules/AC28 night check",
     "asserts": "real config with a good network: queue, SAI, RCC, comment (placeholders filled), no status, not remote resolved"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 238,
+    "line": 237,
     "name": "TestRules_CategoryRules/AC28 android box",
     "asserts": "real config with a good network: queue, SAI, RCC, comment (placeholders filled), no status, not remote resolved"
    }
@@ -926,14 +961,14 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 238,
+    "line": 237,
     "name": "TestRules_CategoryRules/AC29 termination saved",
     "asserts": "real config with a good network: queue, SAI, RCC, comment (placeholders filled), no status, not remote resolved"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 238,
+    "line": 237,
     "name": "TestRules_CategoryRules/AC29 password and SSID changed",
     "asserts": "real config with a good network: queue, SAI, RCC, comment (placeholders filled), no status, not remote resolved"
    }
@@ -975,21 +1010,21 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 238,
+    "line": 237,
     "name": "TestRules_CategoryRules/AC30 plan started 29 days ago",
     "asserts": "real config with a good network: queue, SAI, RCC, comment (placeholders filled), no status, not remote resolved"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 238,
+    "line": 237,
     "name": "TestRules_CategoryRules/AC30 regardless of usage",
     "asserts": "real config with a good network: queue, SAI, RCC, comment (placeholders filled), no status, not remote resolved"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 470,
+    "line": 469,
     "name": "TestRules_NewCustomerAndUsageEdges/plan started 30 days ago is remotely resolved",
     "asserts": "plan start 30 and 45 days ago is not a new customer"
    }
@@ -1000,7 +1035,7 @@
  },
  {
   "ac": "AC31",
-  "status": "covered",
+  "status": "partial",
   "functions": [
    {
     "repo": "noc_automation",
@@ -1049,14 +1084,14 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 238,
+    "line": 237,
     "name": "TestRules_CategoryRules/AC31 low usage in 24 hours",
     "asserts": "real config with a good network: queue, SAI, RCC, comment (placeholders filled), no status, not remote resolved"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 470,
+    "line": 469,
     "name": "TestRules_NewCustomerAndUsageEdges/usage over 1 GB is remotely resolved",
     "asserts": "usage over 1 GB is remotely resolved"
    },
@@ -1076,7 +1111,7 @@
    }
   ],
   "how_mm": "IsUsageOverGB (Node-RED onu.is_usage_over_gb) false ဆိုရင် NOC queue၊ Customer Site / Customer-CPE နဲ့ \"under 1 GB\" comment ပေးပါတယ်။ false ဖြစ်ပြီး onu.is_usage_over_gb error (2008) ရှိရင် onu_error_event (S4) ကို သွားပါတယ်။",
-  "gap_mm": "Low usage → NOC နဲ့ usage မရတဲ့အခါ (error 2008) error route (AC11) ကို သွားတာ နှစ်ခုလုံး test ရှိပြီ (#22962 (a) ပြင်ပြီး: engine က step ရဲ့ Node-RED error ကို condition မတိုင်ခင် စစ်တယ်)။ 1 GB အတိအကျကို Node-RED က ဆုံးဖြတ်ပါတယ်။",
-  "note_en": "IS_FALSE on is_usage_over_gb; missing usage (error 2008) now takes the error route (#22962 a fixed, error checked before the condition). 1 GB boundary is decided by Node-RED."
+  "gap_mm": "\"1 GB အောက် (1 GB တိတိ မပါ)\" ကို Node-RED က တွက်ပြီး noc_automation ဆီ flag (true/false) ပဲ ပို့တယ် (normalize_response.go)။ ဒီ repo ၄ ခုထဲက ဘယ် test ကမှ threshold ကို မစစ်ဘူး — Node-RED ဘက် test ဒါမှမဟုတ် \"Node-RED က တာဝန်ယူ\" ဆိုတဲ့ PO note လိုတယ်။",
+  "note_en": "The threshold is computed in Node-RED, which sends noc_automation only the result flag (normalize_response.go); no test in these four repos checks it. Needs a Node-RED-side test or a PO note that Node-RED owns it."
  }
 ]

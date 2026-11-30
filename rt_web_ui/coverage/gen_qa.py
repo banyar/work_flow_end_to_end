@@ -4,6 +4,7 @@
 import json, os, re, sys, subprocess, datetime, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from qa_map import M
+from testloc import locate
 from scenario_mm import S as SCEN_MM
 HERE = os.path.dirname(os.path.abspath(__file__))
 RT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
@@ -58,7 +59,8 @@ for i, r in enumerate(d['rows']):
         for a in m['acs']:
             for t in cov[a]['tests']:
                 if t['name'] not in [x['name'] for x in tests]:
-                    tests.append(dict(repo=t['repo'], file=t['file'], line=t['line'], name=t['name'], asserts=t.get('asserts', ''), ac=a))
+                    loc = locate(dict(t))
+                    tests.append(dict(repo=loc['repo'], file=loc['file'], line=loc['line'], name=t['name'], asserts=t.get('asserts', ''), ac=a))
     else:
         tests = []
         for n in names:

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 16:16",
+ "generated": "2026-11-30 10:33",
  "cases": {
   "ADM-01": [
    {
@@ -13,7 +13,14 @@
       "name": "TestRules_RemoteResolveDefault",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-      "line": 327,
+      "line": 326,
+      "state": "pass"
+     },
+     {
+      "name": "TestProcessTicket_StatusPerDecision",
+      "repo": "rtutil",
+      "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
+      "line": 136,
       "state": "pass"
      }
     ]
@@ -64,7 +71,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -87,7 +94,7 @@
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      }
     ]
@@ -133,14 +140,14 @@
       "name": "TestParseBCSWebhook_SuccessMessage",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 57,
+      "line": 60,
       "state": "pass"
      },
      {
       "name": "TestParseBCSWebhook_Failed",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 88,
+      "line": 91,
       "state": "pass"
      },
      {
@@ -178,7 +185,7 @@
     "story": "S10",
     "title": "Overall result",
     "mm": "ပြီးဆုံးတဲ့ state ၂ မျိုး — RT update ပြီးရင် TICKET_COMPLETED၊ RT update ပြီး BCS ပါ အောင်ရင် FULLY_COMPLETED။ BCS fail/skip ဖြစ်ရင် TICKET_COMPLETED မှာပဲ ရပ်ပြီး RT ကို ထပ်မ update ဘူး။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestPipelineRunRepository_TransitionState_TicketCompleted",
@@ -216,14 +223,21 @@
       "name": "TestRules_NetworkRules/AC13 CA1 broken",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-      "line": 187,
+      "line": 186,
       "state": "pass"
      },
      {
       "name": "TestRules_NetworkRules/AC13 uplink broken",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-      "line": 187,
+      "line": 186,
+      "state": "pass"
+     },
+     {
+      "name": "TestProcessTicket_StatusPerDecision",
+      "repo": "rtutil",
+      "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
+      "line": 136,
       "state": "pass"
      }
     ]
@@ -236,11 +250,11 @@
     "status": "covered",
     "tests": [
      {
-      "name": "checkRoute (TestRules_NetworkRules / CategoryRules)",
+      "name": "TestRules_NetworkRules",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-      "line": 172,
-      "state": "unknown"
+      "line": 186,
+      "state": "pass"
      },
      {
       "name": "TestRules_RemoteResolveDefault",
@@ -260,21 +274,21 @@
       "name": "TestProcessTicket_StatusPerDecision",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 135,
+      "line": 136,
       "state": "pass"
      },
      {
       "name": "TestProcessTicket_RemoteResolveSkipsClosedStatuses",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 187,
+      "line": 188,
       "state": "pass"
      },
      {
       "name": "TestProcessTicket_QueueMovedBySomeone",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 218,
+      "line": 219,
       "state": "pass"
      }
     ]
@@ -325,7 +339,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -335,7 +349,7 @@
     "story": "S10",
     "title": "Overall result",
     "mm": "ပြီးဆုံးတဲ့ state ၂ မျိုး — RT update ပြီးရင် TICKET_COMPLETED၊ RT update ပြီး BCS ပါ အောင်ရင် FULLY_COMPLETED။ BCS fail/skip ဖြစ်ရင် TICKET_COMPLETED မှာပဲ ရပ်ပြီး RT ကို ထပ်မ update ဘူး။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestPipelineRunRepository_TransitionState_TicketCompleted",
@@ -417,28 +431,28 @@
       "name": "TestEligibility_EligibleServiceTypes",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 240,
+      "line": 241,
       "state": "pass"
      },
      {
       "name": "TestEligibility_EligibleRunContinuesToFetch",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 158,
+      "line": 159,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/service_type not eligible",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestEligibility_ConfigLoadsRulesFromMainJSON",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 138,
+      "line": 139,
       "state": "pass"
      }
     ]
@@ -454,14 +468,7 @@
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/opi_site_code has a value",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
-      "state": "pass"
-     },
-     {
-      "name": "TestEligibility_DisabledRuleIsSkipped",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 237,
+      "line": 178,
       "state": "pass"
      }
     ]
@@ -477,14 +484,14 @@
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/cpe_id missing",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/local_service_id missing",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      }
     ]
@@ -500,21 +507,21 @@
       "name": "TestEligibility_EligibleTicketStatuses",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 226,
+      "line": 227,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/status resolved",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestEligibility_ConfigLoadsRulesFromMainJSON",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 138,
+      "line": 139,
       "state": "pass"
      }
     ]
@@ -532,14 +539,14 @@
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/cpe_id missing",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/local_service_id missing",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      }
     ]
@@ -557,14 +564,14 @@
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/cpe_id missing",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/local_service_id missing",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      }
     ]
@@ -582,14 +589,7 @@
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/opi_site_code has a value",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
-      "state": "pass"
-     },
-     {
-      "name": "TestEligibility_DisabledRuleIsSkipped",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 237,
+      "line": 178,
       "state": "pass"
      }
     ]
@@ -607,28 +607,28 @@
       "name": "TestEligibility_EligibleServiceTypes",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 240,
+      "line": 241,
       "state": "pass"
      },
      {
       "name": "TestEligibility_EligibleRunContinuesToFetch",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 158,
+      "line": 159,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/service_type not eligible",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestEligibility_ConfigLoadsRulesFromMainJSON",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 138,
+      "line": 139,
       "state": "pass"
      }
     ]
@@ -646,21 +646,21 @@
       "name": "TestEligibility_EligibleTicketStatuses",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 226,
+      "line": 227,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/status resolved",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestEligibility_ConfigLoadsRulesFromMainJSON",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 138,
+      "line": 139,
       "state": "pass"
      }
     ]
@@ -678,14 +678,14 @@
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/cpe_id missing",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/local_service_id missing",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      }
     ]
@@ -701,7 +701,7 @@
       "name": "TestRecord_WorkflowEvaluatedKeepsResponseAndDecision",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
-      "line": 67,
+      "line": 69,
       "state": "pass"
      },
      {
@@ -722,21 +722,21 @@
       "name": "TestEligibility_EligibleRunContinuesToFetch",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 158,
+      "line": 159,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      },
      {
@@ -775,7 +775,7 @@
       "name": "TestRecord_WorkflowEvaluatedKeepsResponseAndDecision",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
-      "line": 67,
+      "line": 69,
       "state": "pass"
      },
      {
@@ -796,21 +796,21 @@
       "name": "TestEligibility_EligibleRunContinuesToFetch",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 158,
+      "line": 159,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      },
      {
@@ -849,7 +849,7 @@
       "name": "TestRecord_WorkflowEvaluatedKeepsResponseAndDecision",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
-      "line": 67,
+      "line": 69,
       "state": "pass"
      },
      {
@@ -870,21 +870,21 @@
       "name": "TestEligibility_EligibleRunContinuesToFetch",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 158,
+      "line": 159,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      },
      {
@@ -915,13 +915,13 @@
     "story": "S9",
     "title": "Failure record fields",
     "mm": "Fail ဖြစ်တဲ့ step ကို ticket၊ CPE၊ queue၊ message၊ အချိန် field တွေနဲ့ မှတ်တယ်။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestRetryDisabled_FailedRunRecordHasRequiredFields",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 139,
+      "line": 142,
       "state": "pass"
      },
      {
@@ -960,7 +960,7 @@
       "name": "TestCheckTicket_AlreadyProcessedRecordsFinishedRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 271,
+      "line": 317,
       "state": "pass"
      },
      {
@@ -990,7 +990,7 @@
       "name": "TestRecord_WorkflowEvaluatedKeepsResponseAndDecision",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
-      "line": 67,
+      "line": 69,
       "state": "pass"
      },
      {
@@ -1011,21 +1011,21 @@
       "name": "TestEligibility_EligibleRunContinuesToFetch",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 158,
+      "line": 159,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      },
      {
@@ -1065,7 +1065,7 @@
       "name": "TestCheckTicket_AlreadyProcessedRecordsFinishedRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 271,
+      "line": 317,
       "state": "pass"
      },
      {
@@ -1095,14 +1095,14 @@
       "name": "TestCheckTicket_ProcessedAgainAfter24Hours",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 376,
+      "line": 377,
       "state": "pass"
      },
      {
       "name": "TestCheckTicket_EligibleTicketPasses",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 258,
+      "line": 304,
       "state": "pass"
      },
      {
@@ -1132,14 +1132,14 @@
       "name": "TestCheckTicket_AlreadyProcessedRecordsFinishedRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 271,
+      "line": 317,
       "state": "pass"
      },
      {
       "name": "TestCheckTicket_AlreadyProcessedInsertFailureStillSkips",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 312,
+      "line": 416,
       "state": "pass"
      },
      {
@@ -1164,7 +1164,7 @@
       "name": "TestCheckTicket_AlreadyProcessedRecordsFinishedRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 271,
+      "line": 317,
       "state": "pass"
      },
      {
@@ -1194,14 +1194,14 @@
       "name": "TestCheckTicket_ProcessedAgainAfter24Hours",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 376,
+      "line": 377,
       "state": "pass"
      },
      {
       "name": "TestCheckTicket_EligibleTicketPasses",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 258,
+      "line": 304,
       "state": "pass"
      },
      {
@@ -1233,77 +1233,56 @@
       "name": "TestFetchCPEStatus_DecodesEverySection",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_fetch_test.go",
-      "line": 79,
+      "line": 77,
       "state": "pass"
      },
      {
       "name": "TestFetchCPEStatus_UnknownCPEIsNotRetried",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_fetch_test.go",
-      "line": 147,
+      "line": 143,
       "state": "pass"
      },
      {
       "name": "TestFetchCPEStatus_RetriesUntilAnAnswer",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_fetch_test.go",
-      "line": 159,
+      "line": 155,
       "state": "pass"
      },
      {
       "name": "TestFetchCPEStatus_GivesUpAfterMaxRetries",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_fetch_test.go",
-      "line": 175,
+      "line": 171,
       "state": "pass"
      },
      {
       "name": "TestNormalizeNodeRedResponse",
       "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/response/normalize_response_test.go",
-      "line": 13,
+      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/normalize_response_test.go",
+      "line": 14,
       "state": "pass"
      },
      {
       "name": "TestNormalizeNodeRedResponse_EmptyInput",
       "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/response/normalize_response_test.go",
-      "line": 84,
+      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/normalize_response_test.go",
+      "line": 87,
       "state": "pass"
      },
      {
       "name": "TestNormalizeNodeRedResponse_SingleTag",
       "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/response/normalize_response_test.go",
-      "line": 94,
+      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/normalize_response_test.go",
+      "line": 97,
       "state": "pass"
      },
      {
       "name": "TestEligibility_EligibleRunContinuesToFetch",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 158,
-      "state": "pass"
-     },
-     {
-      "name": "TestNodeRedLimit",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_service_test.go",
-      "line": 82,
-      "state": "pass"
-     },
-     {
-      "name": "TestNodeRedSleepFreesSlot",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_service_test.go",
-      "line": 115,
-      "state": "pass"
-     },
-     {
-      "name": "TestGuard_FetchFailureSchedulesRetryFromFetching",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 157,
+      "line": 159,
       "state": "pass"
      }
     ]
@@ -1354,28 +1333,7 @@
       "name": "TestRetryDisabled_FetchFailureClosesRunWithoutSavingIt",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 46,
-      "state": "pass"
-     },
-     {
-      "name": "TestNodeRedSleepFreesSlot",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_service_test.go",
-      "line": 115,
-      "state": "pass"
-     },
-     {
-      "name": "TestNewNodeRedClient_InvalidConfig",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/node_red_client_test.go",
-      "line": 29,
-      "state": "pass"
-     },
-     {
-      "name": "TestGuard_FetchFailureSchedulesRetryFromFetching",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 157,
+      "line": 48,
       "state": "pass"
      }
     ]
@@ -1391,14 +1349,7 @@
       "name": "TestRetryDisabled_FetchFailureClosesRunWithoutSavingIt",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 46,
-      "state": "pass"
-     },
-     {
-      "name": "TestNocAutomationReport_RunItems",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-      "line": 122,
+      "line": 48,
       "state": "pass"
      },
      {
@@ -1415,7 +1366,7 @@
     "story": "S4",
     "title": "API failure logged",
     "mm": "API fail၊ timeout ဒါမှမဟုတ် response မမှန်ရင် API name၊ အကြောင်းရင်း၊ detail၊ ရလဒ်ကို မှတ်တယ်။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestFetchCPEStatus_FailureSaysWhatFailed",
@@ -1495,7 +1446,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -1513,7 +1464,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -1521,20 +1472,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
       "line": 69,
-      "state": "pass"
-     },
-     {
-      "name": "TestCrash_BeforeProduce_SweeperClosesRun",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/remote_resolve_crash_test.go",
-      "line": 172,
-      "state": "pass"
-     },
-     {
-      "name": "TestPipelineRetryRepository_ScheduleRetryFromState",
-      "repo": "rtdatacore",
-      "file": "rtdatacore/pkg/driven/rtdb/pipeline_retry_repository_test.go",
-      "line": 14,
       "state": "pass"
      }
     ]
@@ -1550,7 +1487,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -1558,13 +1495,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_sweeper_test.go",
       "line": 105,
-      "state": "pass"
-     },
-     {
-      "name": "TestNocAutomationReport_RunItems",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-      "line": 122,
       "state": "pass"
      }
     ]
@@ -1582,7 +1512,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -1590,20 +1520,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
       "line": 69,
-      "state": "pass"
-     },
-     {
-      "name": "TestCrash_BeforeProduce_SweeperClosesRun",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/remote_resolve_crash_test.go",
-      "line": 172,
-      "state": "pass"
-     },
-     {
-      "name": "TestPipelineRetryRepository_ScheduleRetryFromState",
-      "repo": "rtdatacore",
-      "file": "rtdatacore/pkg/driven/rtdb/pipeline_retry_repository_test.go",
-      "line": 14,
       "state": "pass"
      }
     ]
@@ -1619,7 +1535,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -1627,13 +1543,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_sweeper_test.go",
       "line": 105,
-      "state": "pass"
-     },
-     {
-      "name": "TestNocAutomationReport_RunItems",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-      "line": 122,
       "state": "pass"
      }
     ]
@@ -1643,13 +1552,13 @@
     "story": "S9",
     "title": "Failure record fields",
     "mm": "Fail ဖြစ်တဲ့ step ကို ticket၊ CPE၊ queue၊ message၊ အချိန် field တွေနဲ့ မှတ်တယ်။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestRetryDisabled_FailedRunRecordHasRequiredFields",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 139,
+      "line": 142,
       "state": "pass"
      },
      {
@@ -1723,7 +1632,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -1746,7 +1655,7 @@
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      }
     ]
@@ -1758,7 +1667,7 @@
     "story": "S10",
     "title": "Overall result",
     "mm": "ပြီးဆုံးတဲ့ state ၂ မျိုး — RT update ပြီးရင် TICKET_COMPLETED၊ RT update ပြီး BCS ပါ အောင်ရင် FULLY_COMPLETED။ BCS fail/skip ဖြစ်ရင် TICKET_COMPLETED မှာပဲ ရပ်ပြီး RT ကို ထပ်မ update ဘူး။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestPipelineRunRepository_TransitionState_TicketCompleted",
@@ -1796,7 +1705,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -1804,13 +1713,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_sweeper_test.go",
       "line": 105,
-      "state": "pass"
-     },
-     {
-      "name": "TestNocAutomationReport_RunItems",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-      "line": 122,
       "state": "pass"
      }
     ]
@@ -1835,7 +1737,7 @@
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      }
     ]
@@ -1876,7 +1778,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -1884,20 +1786,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
       "line": 69,
-      "state": "pass"
-     },
-     {
-      "name": "TestCrash_BeforeProduce_SweeperClosesRun",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/remote_resolve_crash_test.go",
-      "line": 172,
-      "state": "pass"
-     },
-     {
-      "name": "TestPipelineRetryRepository_ScheduleRetryFromState",
-      "repo": "rtdatacore",
-      "file": "rtdatacore/pkg/driven/rtdb/pipeline_retry_repository_test.go",
-      "line": 14,
       "state": "pass"
      }
     ]
@@ -1922,7 +1810,7 @@
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      }
     ]
@@ -1947,7 +1835,7 @@
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      }
     ]
@@ -1963,7 +1851,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -1971,20 +1859,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
       "line": 69,
-      "state": "pass"
-     },
-     {
-      "name": "TestCrash_BeforeProduce_SweeperClosesRun",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/remote_resolve_crash_test.go",
-      "line": 172,
-      "state": "pass"
-     },
-     {
-      "name": "TestPipelineRetryRepository_ScheduleRetryFromState",
-      "repo": "rtdatacore",
-      "file": "rtdatacore/pkg/driven/rtdb/pipeline_retry_repository_test.go",
-      "line": 14,
       "state": "pass"
      }
     ]
@@ -2025,7 +1899,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -2033,13 +1907,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_sweeper_test.go",
       "line": 105,
-      "state": "pass"
-     },
-     {
-      "name": "TestNocAutomationReport_RunItems",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-      "line": 122,
       "state": "pass"
      }
     ]
@@ -2092,7 +1959,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -2175,7 +2042,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -2224,14 +2091,7 @@
       "name": "TestRetryDisabled_FetchFailureClosesRunWithoutSavingIt",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 46,
-      "state": "pass"
-     },
-     {
-      "name": "TestNocAutomationReport_RunItems",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-      "line": 122,
+      "line": 48,
       "state": "pass"
      },
      {
@@ -2294,7 +2154,7 @@
       "name": "TestRecord_WorkflowEvaluatedKeepsResponseAndDecision",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
-      "line": 67,
+      "line": 69,
       "state": "pass"
      },
      {
@@ -2315,21 +2175,21 @@
       "name": "TestEligibility_EligibleRunContinuesToFetch",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 158,
+      "line": 159,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      },
      {
@@ -2360,13 +2220,13 @@
     "story": "S9",
     "title": "Failure record fields",
     "mm": "Fail ဖြစ်တဲ့ step ကို ticket၊ CPE၊ queue၊ message၊ အချိန် field တွေနဲ့ မှတ်တယ်။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestRetryDisabled_FailedRunRecordHasRequiredFields",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 139,
+      "line": 142,
       "state": "pass"
      },
      {
@@ -2472,7 +2332,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -2549,11 +2409,11 @@
     "status": "covered",
     "tests": [
      {
-      "name": "checkRoute (TestRules_NetworkRules / CategoryRules)",
+      "name": "TestRules_NetworkRules",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-      "line": 172,
-      "state": "unknown"
+      "line": 186,
+      "state": "pass"
      },
      {
       "name": "TestRules_RemoteResolveDefault",
@@ -2573,21 +2433,21 @@
       "name": "TestProcessTicket_StatusPerDecision",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 135,
+      "line": 136,
       "state": "pass"
      },
      {
       "name": "TestProcessTicket_RemoteResolveSkipsClosedStatuses",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 187,
+      "line": 188,
       "state": "pass"
      },
      {
       "name": "TestProcessTicket_QueueMovedBySomeone",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 218,
+      "line": 219,
       "state": "pass"
      }
     ]
@@ -2638,7 +2498,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -2691,7 +2551,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -2744,7 +2604,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -2759,11 +2619,11 @@
     "status": "covered",
     "tests": [
      {
-      "name": "checkRoute (TestRules_NetworkRules / CategoryRules)",
+      "name": "TestRules_NetworkRules",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-      "line": 172,
-      "state": "unknown"
+      "line": 186,
+      "state": "pass"
      },
      {
       "name": "TestRules_RemoteResolveDefault",
@@ -2783,21 +2643,21 @@
       "name": "TestProcessTicket_StatusPerDecision",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 135,
+      "line": 136,
       "state": "pass"
      },
      {
       "name": "TestProcessTicket_RemoteResolveSkipsClosedStatuses",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 187,
+      "line": 188,
       "state": "pass"
      },
      {
       "name": "TestProcessTicket_QueueMovedBySomeone",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 218,
+      "line": 219,
       "state": "pass"
      }
     ]
@@ -2848,7 +2708,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -2901,7 +2761,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -2949,14 +2809,14 @@
       "name": "TestParseBCSWebhook_SuccessMessage",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 57,
+      "line": 60,
       "state": "pass"
      },
      {
       "name": "TestParseBCSWebhook_Failed",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 88,
+      "line": 91,
       "state": "pass"
      },
      {
@@ -2994,7 +2854,7 @@
     "story": "S4",
     "title": "API failure logged",
     "mm": "API fail၊ timeout ဒါမှမဟုတ် response မမှန်ရင် API name၊ အကြောင်းရင်း၊ detail၊ ရလဒ်ကို မှတ်တယ်။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestFetchCPEStatus_FailureSaysWhatFailed",
@@ -3074,7 +2934,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -3127,7 +2987,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -3175,7 +3035,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -3183,13 +3043,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_sweeper_test.go",
       "line": 105,
-      "state": "pass"
-     },
-     {
-      "name": "TestNocAutomationReport_RunItems",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-      "line": 122,
       "state": "pass"
      }
     ]
@@ -3199,7 +3052,7 @@
     "story": "S10",
     "title": "Overall result",
     "mm": "ပြီးဆုံးတဲ့ state ၂ မျိုး — RT update ပြီးရင် TICKET_COMPLETED၊ RT update ပြီး BCS ပါ အောင်ရင် FULLY_COMPLETED။ BCS fail/skip ဖြစ်ရင် TICKET_COMPLETED မှာပဲ ရပ်ပြီး RT ကို ထပ်မ update ဘူး။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestPipelineRunRepository_TransitionState_TicketCompleted",
@@ -3272,7 +3125,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -3355,7 +3208,7 @@
       "name": "TestProcessTicket_AddsDecisionComment",
       "repo": "rtutil",
       "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-      "line": 321,
+      "line": 327,
       "state": "pass"
      }
     ]
@@ -3440,7 +3293,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -3448,13 +3301,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_sweeper_test.go",
       "line": 105,
-      "state": "pass"
-     },
-     {
-      "name": "TestNocAutomationReport_RunItems",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-      "line": 122,
       "state": "pass"
      }
     ]
@@ -3472,7 +3318,7 @@
       "name": "TestCheckTicket_AlreadyProcessedRecordsFinishedRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 271,
+      "line": 317,
       "state": "pass"
      },
      {
@@ -3502,14 +3348,14 @@
       "name": "TestCheckTicket_ProcessedAgainAfter24Hours",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 376,
+      "line": 377,
       "state": "pass"
      },
      {
       "name": "TestCheckTicket_EligibleTicketPasses",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 258,
+      "line": 304,
       "state": "pass"
      },
      {
@@ -3541,14 +3387,7 @@
       "name": "TestRetryDisabled_FetchFailureClosesRunWithoutSavingIt",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 46,
-      "state": "pass"
-     },
-     {
-      "name": "TestNocAutomationReport_RunItems",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-      "line": 122,
+      "line": 48,
       "state": "pass"
      },
      {
@@ -3611,14 +3450,14 @@
       "name": "TestParseBCSWebhook_SuccessMessage",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 57,
+      "line": 60,
       "state": "pass"
      },
      {
       "name": "TestParseBCSWebhook_Failed",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 88,
+      "line": 91,
       "state": "pass"
      },
      {
@@ -3656,7 +3495,7 @@
     "story": "S10",
     "title": "Overall result",
     "mm": "ပြီးဆုံးတဲ့ state ၂ မျိုး — RT update ပြီးရင် TICKET_COMPLETED၊ RT update ပြီး BCS ပါ အောင်ရင် FULLY_COMPLETED။ BCS fail/skip ဖြစ်ရင် TICKET_COMPLETED မှာပဲ ရပ်ပြီး RT ကို ထပ်မ update ဘူး။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestPipelineRunRepository_TransitionState_TicketCompleted",
@@ -3732,7 +3571,7 @@
     "story": "S10",
     "title": "Overall result",
     "mm": "ပြီးဆုံးတဲ့ state ၂ မျိုး — RT update ပြီးရင် TICKET_COMPLETED၊ RT update ပြီး BCS ပါ အောင်ရင် FULLY_COMPLETED။ BCS fail/skip ဖြစ်ရင် TICKET_COMPLETED မှာပဲ ရပ်ပြီး RT ကို ထပ်မ update ဘူး။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestPipelineRunRepository_TransitionState_TicketCompleted",
@@ -3771,14 +3610,14 @@
       "name": "TestParseBCSWebhook_SuccessMessage",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 57,
+      "line": 60,
       "state": "pass"
      },
      {
       "name": "TestParseBCSWebhook_Failed",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 88,
+      "line": 91,
       "state": "pass"
      },
      {
@@ -3824,14 +3663,14 @@
       "name": "TestParseBCSWebhook_SuccessMessage",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 57,
+      "line": 60,
       "state": "pass"
      },
      {
       "name": "TestParseBCSWebhook_Failed",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 88,
+      "line": 91,
       "state": "pass"
      },
      {
@@ -3877,14 +3716,14 @@
       "name": "TestParseBCSWebhook_SuccessMessage",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 57,
+      "line": 60,
       "state": "pass"
      },
      {
       "name": "TestParseBCSWebhook_Failed",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 88,
+      "line": 91,
       "state": "pass"
      },
      {
@@ -3930,14 +3769,14 @@
       "name": "TestParseBCSWebhook_SuccessMessage",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 57,
+      "line": 60,
       "state": "pass"
      },
      {
       "name": "TestParseBCSWebhook_Failed",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 88,
+      "line": 91,
       "state": "pass"
      },
      {
@@ -3983,14 +3822,14 @@
       "name": "TestParseBCSWebhook_SuccessMessage",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 57,
+      "line": 60,
       "state": "pass"
      },
      {
       "name": "TestParseBCSWebhook_Failed",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 88,
+      "line": 91,
       "state": "pass"
      },
      {
@@ -4072,28 +3911,7 @@
       "name": "TestRetryDisabled_FetchFailureClosesRunWithoutSavingIt",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 46,
-      "state": "pass"
-     },
-     {
-      "name": "TestNodeRedSleepFreesSlot",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_service_test.go",
-      "line": 115,
-      "state": "pass"
-     },
-     {
-      "name": "TestNewNodeRedClient_InvalidConfig",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/node_red_client_test.go",
-      "line": 29,
-      "state": "pass"
-     },
-     {
-      "name": "TestGuard_FetchFailureSchedulesRetryFromFetching",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 157,
+      "line": 48,
       "state": "pass"
      }
     ]
@@ -4109,14 +3927,7 @@
       "name": "TestRetryDisabled_FetchFailureClosesRunWithoutSavingIt",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 46,
-      "state": "pass"
-     },
-     {
-      "name": "TestNocAutomationReport_RunItems",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-      "line": 122,
+      "line": 48,
       "state": "pass"
      },
      {
@@ -4139,7 +3950,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -4147,20 +3958,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
       "line": 69,
-      "state": "pass"
-     },
-     {
-      "name": "TestCrash_BeforeProduce_SweeperClosesRun",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/remote_resolve_crash_test.go",
-      "line": 172,
-      "state": "pass"
-     },
-     {
-      "name": "TestPipelineRetryRepository_ScheduleRetryFromState",
-      "repo": "rtdatacore",
-      "file": "rtdatacore/pkg/driven/rtdb/pipeline_retry_repository_test.go",
-      "line": 14,
       "state": "pass"
      }
     ]
@@ -4176,7 +3973,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -4184,13 +3981,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_sweeper_test.go",
       "line": 105,
-      "state": "pass"
-     },
-     {
-      "name": "TestNocAutomationReport_RunItems",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-      "line": 122,
       "state": "pass"
      }
     ]
@@ -4200,7 +3990,7 @@
     "story": "S4",
     "title": "API failure logged",
     "mm": "API fail၊ timeout ဒါမှမဟုတ် response မမှန်ရင် API name၊ အကြောင်းရင်း၊ detail၊ ရလဒ်ကို မှတ်တယ်။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestFetchCPEStatus_FailureSaysWhatFailed",
@@ -4303,28 +4093,7 @@
       "name": "TestRetryDisabled_FetchFailureClosesRunWithoutSavingIt",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 46,
-      "state": "pass"
-     },
-     {
-      "name": "TestNodeRedSleepFreesSlot",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_service_test.go",
-      "line": 115,
-      "state": "pass"
-     },
-     {
-      "name": "TestNewNodeRedClient_InvalidConfig",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/node_red_client_test.go",
-      "line": 29,
-      "state": "pass"
-     },
-     {
-      "name": "TestGuard_FetchFailureSchedulesRetryFromFetching",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 157,
+      "line": 48,
       "state": "pass"
      }
     ]
@@ -4340,7 +4109,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -4348,20 +4117,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
       "line": 69,
-      "state": "pass"
-     },
-     {
-      "name": "TestCrash_BeforeProduce_SweeperClosesRun",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/remote_resolve_crash_test.go",
-      "line": 172,
-      "state": "pass"
-     },
-     {
-      "name": "TestPipelineRetryRepository_ScheduleRetryFromState",
-      "repo": "rtdatacore",
-      "file": "rtdatacore/pkg/driven/rtdb/pipeline_retry_repository_test.go",
-      "line": 14,
       "state": "pass"
      }
     ]
@@ -4379,7 +4134,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -4387,20 +4142,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
       "line": 69,
-      "state": "pass"
-     },
-     {
-      "name": "TestCrash_BeforeProduce_SweeperClosesRun",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/remote_resolve_crash_test.go",
-      "line": 172,
-      "state": "pass"
-     },
-     {
-      "name": "TestPipelineRetryRepository_ScheduleRetryFromState",
-      "repo": "rtdatacore",
-      "file": "rtdatacore/pkg/driven/rtdb/pipeline_retry_repository_test.go",
-      "line": 14,
       "state": "pass"
      }
     ]
@@ -4453,28 +4194,7 @@
       "name": "TestRetryDisabled_FetchFailureClosesRunWithoutSavingIt",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 46,
-      "state": "pass"
-     },
-     {
-      "name": "TestNodeRedSleepFreesSlot",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_service_test.go",
-      "line": 115,
-      "state": "pass"
-     },
-     {
-      "name": "TestNewNodeRedClient_InvalidConfig",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/node_red_client_test.go",
-      "line": 29,
-      "state": "pass"
-     },
-     {
-      "name": "TestGuard_FetchFailureSchedulesRetryFromFetching",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 157,
+      "line": 48,
       "state": "pass"
      }
     ]
@@ -4490,7 +4210,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -4498,20 +4218,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
       "line": 69,
-      "state": "pass"
-     },
-     {
-      "name": "TestCrash_BeforeProduce_SweeperClosesRun",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/remote_resolve_crash_test.go",
-      "line": 172,
-      "state": "pass"
-     },
-     {
-      "name": "TestPipelineRetryRepository_ScheduleRetryFromState",
-      "repo": "rtdatacore",
-      "file": "rtdatacore/pkg/driven/rtdb/pipeline_retry_repository_test.go",
-      "line": 14,
       "state": "pass"
      }
     ]
@@ -4530,7 +4236,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -4538,13 +4244,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_sweeper_test.go",
       "line": 105,
-      "state": "pass"
-     },
-     {
-      "name": "TestNocAutomationReport_RunItems",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-      "line": 122,
       "state": "pass"
      }
     ]
@@ -4563,7 +4262,7 @@
       "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-      "line": 84,
+      "line": 85,
       "state": "pass"
      },
      {
@@ -4571,13 +4270,6 @@
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_sweeper_test.go",
       "line": 105,
-      "state": "pass"
-     },
-     {
-      "name": "TestNocAutomationReport_RunItems",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-      "line": 122,
       "state": "pass"
      }
     ]
@@ -4597,14 +4289,14 @@
       "name": "TestParseBCSWebhook_SuccessMessage",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 57,
+      "line": 60,
       "state": "pass"
      },
      {
       "name": "TestParseBCSWebhook_Failed",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 88,
+      "line": 91,
       "state": "pass"
      },
      {
@@ -4650,14 +4342,14 @@
       "name": "TestParseBCSWebhook_SuccessMessage",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 57,
+      "line": 60,
       "state": "pass"
      },
      {
       "name": "TestParseBCSWebhook_Failed",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-      "line": 88,
+      "line": 91,
       "state": "pass"
      },
      {
@@ -4706,28 +4398,28 @@
       "name": "TestEligibility_EligibleServiceTypes",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 240,
+      "line": 241,
       "state": "pass"
      },
      {
       "name": "TestEligibility_EligibleRunContinuesToFetch",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 158,
+      "line": 159,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/service_type not eligible",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestEligibility_ConfigLoadsRulesFromMainJSON",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 138,
+      "line": 139,
       "state": "pass"
      }
     ]
@@ -4743,14 +4435,7 @@
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/opi_site_code has a value",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
-      "state": "pass"
-     },
-     {
-      "name": "TestEligibility_DisabledRuleIsSkipped",
-      "repo": "noc_automation",
-      "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 237,
+      "line": 178,
       "state": "pass"
      }
     ]
@@ -4766,14 +4451,14 @@
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/cpe_id missing",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/local_service_id missing",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      }
     ]
@@ -4789,21 +4474,21 @@
       "name": "TestEligibility_EligibleTicketStatuses",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 226,
+      "line": 227,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible/status resolved",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestEligibility_ConfigLoadsRulesFromMainJSON",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 138,
+      "line": 139,
       "state": "pass"
      }
     ]
@@ -4821,7 +4506,7 @@
       "name": "TestCheckTicket_AlreadyProcessedRecordsFinishedRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 271,
+      "line": 317,
       "state": "pass"
      },
      {
@@ -4851,14 +4536,14 @@
       "name": "TestCheckTicket_AlreadyProcessedRecordsFinishedRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 271,
+      "line": 317,
       "state": "pass"
      },
      {
       "name": "TestCheckTicket_AlreadyProcessedInsertFailureStillSkips",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 312,
+      "line": 416,
       "state": "pass"
      },
      {
@@ -4883,7 +4568,7 @@
       "name": "TestRecord_WorkflowEvaluatedKeepsResponseAndDecision",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
-      "line": 67,
+      "line": 69,
       "state": "pass"
      },
      {
@@ -4904,21 +4589,21 @@
       "name": "TestEligibility_EligibleRunContinuesToFetch",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 158,
+      "line": 159,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      },
      {
@@ -4949,7 +4634,7 @@
     "story": "S4",
     "title": "API failure logged",
     "mm": "API fail၊ timeout ဒါမှမဟုတ် response မမှန်ရင် API name၊ အကြောင်းရင်း၊ detail၊ ရလဒ်ကို မှတ်တယ်။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestFetchCPEStatus_FailureSaysWhatFailed",
@@ -4994,7 +4679,7 @@
       "name": "TestRecord_WorkflowEvaluatedKeepsResponseAndDecision",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
-      "line": 67,
+      "line": 69,
       "state": "pass"
      },
      {
@@ -5015,21 +4700,21 @@
       "name": "TestEligibility_EligibleRunContinuesToFetch",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 158,
+      "line": 159,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      },
      {
@@ -5068,7 +4753,7 @@
       "name": "TestRecord_WorkflowEvaluatedKeepsResponseAndDecision",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
-      "line": 67,
+      "line": 69,
       "state": "pass"
      },
      {
@@ -5089,21 +4774,21 @@
       "name": "TestEligibility_EligibleRunContinuesToFetch",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 158,
+      "line": 159,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      },
      {
@@ -5142,7 +4827,7 @@
       "name": "TestRecord_WorkflowEvaluatedKeepsResponseAndDecision",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
-      "line": 67,
+      "line": 69,
       "state": "pass"
      },
      {
@@ -5163,21 +4848,21 @@
       "name": "TestEligibility_EligibleRunContinuesToFetch",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 158,
+      "line": 159,
       "state": "pass"
      },
      {
       "name": "TestEligibility_RuleFailureMakesRunNotEligible",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 177,
+      "line": 178,
       "state": "pass"
      },
      {
       "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-      "line": 93,
+      "line": 104,
       "state": "pass"
      },
      {
@@ -5216,7 +4901,7 @@
       "name": "TestCheckTicket_AlreadyProcessedRecordsFinishedRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 271,
+      "line": 317,
       "state": "pass"
      },
      {
@@ -5288,7 +4973,7 @@
     "story": "S4",
     "title": "API failure logged",
     "mm": "API fail၊ timeout ဒါမှမဟုတ် response မမှန်ရင် API name၊ အကြောင်းရင်း၊ detail၊ ရလဒ်ကို မှတ်တယ်။",
-    "status": "covered",
+    "status": "partial",
     "tests": [
      {
       "name": "TestFetchCPEStatus_FailureSaysWhatFailed",
@@ -5334,7 +5019,7 @@
       "name": "TestCheckTicket_AlreadyProcessedRecordsFinishedRun",
       "repo": "noc_automation",
       "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-      "line": 271,
+      "line": 317,
       "state": "pass"
      },
      {

@@ -61,30 +61,9 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-    "line": 46,
+    "line": 48,
     "name": "TestRetryDisabled_FetchFailureClosesRunWithoutSavingIt",
     "asserts": "RETRY_WORKER_ENABLED=false (deployed config, child process): fetch failure -> no retry job, run FETCHING_CPE_STATUS -> FAILED_PERMANENT with cpe_fetch_failed_retry_disabled and the error as reason, nothing published (RT untouched)"
-   },
-   {
-    "repo": "noc_automation",
-    "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_service_test.go",
-    "line": 115,
-    "name": "TestNodeRedSleepFreesSlot",
-    "asserts": "a failed first call is retried after a fixed sleep and then succeeds (2 attempts, 300ms delay)"
-   },
-   {
-    "repo": "noc_automation",
-    "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/node_red_client_test.go",
-    "line": 29,
-    "name": "TestNewNodeRedClient_InvalidConfig",
-    "asserts": "client refuses missing/zero NODE_RED_MAX_RETRIES and NODE_RED_TIMEOUT"
-   },
-   {
-    "repo": "noc_automation",
-    "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-    "line": 157,
-    "name": "TestGuard_FetchFailureSchedulesRetryFromFetching",
-    "asserts": "with retry worker ON (test default) a fetch failure SAVES a retry job - the opposite of the AC's deployed config"
    }
   ],
   "how_mm": "FetchCPEStatus က NODE_RED_MAX_RETRIES (=3) ကြိမ်အထိ loop ပတ်ပြီး ကြိမ်တိုင်းကြား NODE_RED_RETRY_DELAY_MS (=1000ms) တည်ငြိမ်စွာ စောင့်သည် (backoff မရှိ)။ http.Client Timeout = NODE_RED_TIMEOUT (=30s)။ RETRY_WORKER_ENABLED=false ဆိုရင် scheduleRetry က retry job မသိမ်းဘဲ run ကို FAILED_PERMANENT ပိတ်သည်။ 404 (CPE not found) ဆိုရင် ထပ်ခေါ်လည်း အဖြေ မပြောင်းလို့ retry မလုပ်ဘဲ ၁ ကြိမ်တည်းနဲ့ CPE_NOT_FOUND ပိတ်တယ် — PO အတည်ပြုပြီး (2026-11-28)။",
@@ -118,16 +97,9 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-    "line": 46,
+    "line": 48,
     "name": "TestRetryDisabled_FetchFailureClosesRunWithoutSavingIt",
     "asserts": "RETRY_WORKER_ENABLED=false (deployed config, child process): fetch failure -> no retry job, run FETCHING_CPE_STATUS -> FAILED_PERMANENT with cpe_fetch_failed_retry_disabled and the error as reason, nothing published (RT untouched)"
-   },
-   {
-    "repo": "noc_automation",
-    "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-    "line": 122,
-    "name": "TestNocAutomationReport_RunItems",
-    "asserts": "a finished non-completed run (API_UNREACHABLE, ALREADY_PROCESSED) is reported as 'Manual Check'"
    },
    {
     "repo": "rtdatacore",
@@ -143,7 +115,7 @@
  },
  {
   "ac": "AC11",
-  "status": "covered",
+  "status": "partial",
   "functions": [
    {
     "repo": "noc_automation",
@@ -228,18 +200,18 @@
    {
     "repo": "rtutil",
     "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-    "line": 272,
+    "line": 278,
     "name": "TestProcessTicket_NodeRedErrorRunIsManualCheck",
     "asserts": "after the RT update: node_red_error → FAILED_PERMANENT / node_red_job_failed with the job error as reason (Manual Check); a routing rule → TICKET_COMPLETED / rt_updated; ticket_status In_Progress"
    }
   ],
   "how_mm": "Engine က step မကိုက်ပြီး api_error_enabled field ရဲ့ value ဗလာ + Node-RED errors ထဲမှာ အဲဒီ datasource_path ရှိရင် onu_error_event (NOC, In Progress, SAI Customer Site, RCC Customer-ONU, error message comment) ထုတ်ပြီး node_red_error ထည့်သည်။ rtutil က ticket update ပြီး run ကို FAILED_PERMANENT (Manual Check) မှတ်သည်။",
-  "gap_mm": "ကွာဟချက် မရှိတော့ပါ။ Error route (NOC/SAI/RCC/comment/node_red_error)၊ error 2008၊ rule မလိုတဲ့ field error ကို လျစ်လျူရှုတာ၊ rtutil က node_red_error ရှိရင် FAILED_PERMANENT (Manual Check) ရွေးတာ အကုန် test ရှိပြီ။ Status In Progress ကို rtutil က New ticket မှာ ထားတယ် (AC36)။",
-  "note_en": "Covered: engine error route (checked before each step's condition), error 2008, unneeded-field errors ignored, and rtutil choosing FAILED_PERMANENT for node_red_error are all tested."
+  "gap_mm": "AC က Node-RED error ဆိုရင် \"status In Progress\" လို့ ဆိုပေမယ့် code နဲ့ test (ticket_status_test) က ReOpen ticket ကို ReOpen အတိုင်း ထားတယ် (routing ဆုံးဖြတ်ချက်လို၊ AC36)။ New ticket ကတော့ In_Progress ဖြစ်တယ်။ ဘယ်ဟာ မှန်လဲ PO ဆုံးဖြတ်ရန်။",
+  "note_en": "The AC says status In Progress on a Node-RED error; code and test keep a ReOpen ticket ReOpen (as a routing decision, AC36); a New ticket does become In_Progress. PO to decide."
  },
  {
   "ac": "AC46",
-  "status": "covered",
+  "status": "partial",
   "functions": [
    {
     "repo": "noc_automation",
@@ -309,8 +281,8 @@
    }
   ],
   "how_mm": "Node-RED client က attempt အကုန် fail ရင် APIFailure (api node_red၊ kind timeout/unreachable/http_status/invalid_response၊ attempts၊ cpe_id၊ http_status) ပြန်ပေးတယ်။ RETRY_WORKER_ENABLED=false မှာ run ကို FAILED_PERMANENT (cpe_fetch_failed_retry_disabled) ပိတ်ပြီး reason = error စာ၊ event detail = API name/kind/attempts/detail ရေးတယ် (2026-11-28 ပြင်)။ RT External API fail ကို API_UNREACHABLE run၊ CPEMS fail ကို bcs_update_failed အဖြစ် မှတ်တယ်။",
-  "gap_mm": "",
-  "note_en": "Node-RED failures are recorded with api, kind (timeout / unreachable / http_status / invalid_response), attempts, cpe_id and HTTP status in the event detail, the error as the reason and FAILED_PERMANENT as the result; RT External API and CPEMS failures were already recorded. Added 2026-11-28."
+  "gap_mm": "Node-RED fail ကို API name/kind/attempts နဲ့ အပြည့် မှတ်ပြီး test ရှိတယ်။ BCS (CPEMS/Peppermint) start fail ကိုတော့ message ပဲ မှတ်တယ် — API name, attempts, kind မပါဘူး (RecordBCSFailure)။",
+  "note_en": "Node-RED failures are fully recorded and tested; a BCS (CPEMS/Peppermint) start failure records only a message, with no API name, attempts or kind (RecordBCSFailure)."
  },
  {
   "ac": "AC38",
@@ -352,7 +324,7 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-    "line": 93,
+    "line": 104,
     "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
     "asserts": "decision is produced once and the run moves to PUBLISHED"
    }
@@ -394,7 +366,7 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-    "line": 84,
+    "line": 85,
     "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
     "asserts": "RETRY_WORKER_ENABLED=false (deployed config, child process) and Kafka failing: Produce called once, no retry job, run FETCHING_CPE_STATUS -> WORKFLOW_EVALUATED -> FAILED_PERMANENT (never PUBLISHED); the workflow_evaluated detail keeps the payload (event-1, Resolved); event kafka_publish_failed_retry_disabled with the Kafka error as reason"
    },
@@ -404,20 +376,6 @@
     "line": 69,
     "name": "TestRecord_WorkflowEvaluatedKeepsResponseAndDecision",
     "asserts": "WORKFLOW_EVALUATED detail holds the whole Node-RED response and the workflow decision (the payload to publish)"
-   },
-   {
-    "repo": "noc_automation",
-    "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/remote_resolve_crash_test.go",
-    "line": 172,
-    "name": "TestCrash_BeforeProduce_SweeperClosesRun",
-    "asserts": "INTEGRATION (real DB): workflow_evaluated event holds the full payload before Produce; sweeper then closes run FAILED_PERMANENT"
-   },
-   {
-    "repo": "rtdatacore",
-    "file": "rtdatacore/pkg/driven/rtdb/pipeline_retry_repository_test.go",
-    "line": 14,
-    "name": "TestPipelineRetryRepository_ScheduleRetryFromState",
-    "asserts": "sqlmock: retry job not written when run moved on / missing (only refusal cases)"
    }
   ],
   "how_mm": "Publish မတိုင်ခင် WORKFLOW_EVALUATED event detail ထဲ payload အပြည့် သိမ်းထားတယ်။ Publish fail ရင် error log ရေးပြီး RETRY_WORKER_ENABLED=false (deploy config) မှာ run ကို FAILED_PERMANENT (kafka_publish_failed_retry_disabled) နဲ့ Kafka error ကို reason အဖြစ် မှတ်ပြီး ပိတ်တယ်။ Fail ဖြစ်တဲ့ fake Kafka နဲ့ test စစ်တယ်။",
@@ -451,7 +409,7 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-    "line": 84,
+    "line": 85,
     "name": "TestRetryDisabled_PublishFailureKeepsPayloadAndClosesRun",
     "asserts": "RETRY_WORKER_ENABLED=false (deployed config, child process) and Kafka failing: Produce called once, no retry job, run FETCHING_CPE_STATUS -> WORKFLOW_EVALUATED -> FAILED_PERMANENT (never PUBLISHED); the workflow_evaluated detail keeps the payload (event-1, Resolved); event kafka_publish_failed_retry_disabled with the Kafka error as reason"
    },
@@ -461,13 +419,6 @@
     "line": 105,
     "name": "TestPublishTimeoutSweeper_SweepOnce",
     "asserts": "a run stuck in WORKFLOW_EVALUATED is closed FAILED_PERMANENT with workflow_publish_timeout"
-   },
-   {
-    "repo": "noc_automation",
-    "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/noc_automation_report_test.go",
-    "line": 122,
-    "name": "TestNocAutomationReport_RunItems",
-    "asserts": "failed terminal runs show as 'Manual Check'"
    }
   ],
   "how_mm": "RETRY_WORKER_ENABLED=false ဖြစ်လို့ publish fail ရင် run ကို FAILED_PERMANENT ပိတ်ပြီး report မှာ Manual Check ပြတယ်။ ပိတ်မသွားရင် sweeper က WORKFLOW_EVALUATED ကြာနေတာကို FAILED_PERMANENT ပိတ်တယ်။ လမ်း ၂ ခုလုံး test ရှိတယ်။",
@@ -476,7 +427,7 @@
  },
  {
   "ac": "AC45",
-  "status": "covered",
+  "status": "partial",
   "functions": [
    {
     "repo": "noc_automation",
@@ -501,7 +452,7 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/retry_disabled_test.go",
-    "line": 139,
+    "line": 142,
     "name": "TestRetryDisabled_FailedRunRecordHasRequiredFields",
     "asserts": "Node-RED fetch failed and Kafka publish failed (RETRY_WORKER_ENABLED=false): the failed run record has ticket_id 2394, ticket status, cpe_id, local_service_id, before_queue NOC, target_queue once decided, the request snapshot, and a FAILED_PERMANENT transition from the failed step with its event, component and the error as reason"
    },
@@ -528,8 +479,8 @@
    }
   ],
   "how_mm": "pipeline_runs row တစ်ခုမှာ ticket_id, cpe_id, before_queue/target_queue, last_state_reason, created/updated/completed_at ရှိပြီး pipeline_run_events မှာ step တိုင်း မှတ်တယ်။ Node-RED fail နဲ့ Kafka publish fail ဖြစ်တဲ့ run record မှာ field အကုန် ပါကြောင်း test တစ်ခုတည်းက စစ်တယ်။ created_at က insert မှာ၊ completed_at က FAILED_PERMANENT ပြောင်းချိန်မှာ repository က ရေးတယ် (rtdatacore test)။",
-  "gap_mm": "",
-  "note_en": "One test checks the failed run record of both failures (Node-RED fetch, Kafka publish) carries the ticket, CPE, queues, message and failed step; created_at / completed_at are set by the repository (rtdatacore tests)."
+  "gap_mm": "Fail record ရဲ့ created_at / updated_at / completed_at တန်ဖိုးကို တကယ် မစစ်ဘူး။ TransitionStateIf test က UPDATE ထဲမှာ completed_at column ပါလားပဲ regex နဲ့ ကြည့်တယ်။",
+  "note_en": "created_at / updated_at / completed_at on the failure record are not checked; TransitionStateIf only regex-matches that completed_at is in the UPDATE."
  },
  {
   "ac": "AC47",
@@ -663,14 +614,14 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-    "line": 57,
+    "line": 60,
     "name": "TestParseBCSWebhook_SuccessMessage",
     "asserts": "succeeded_new_channel -> 'Success (new channel)', succeeded_same_channel -> 'Success (same channel)'"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/helpers/bcs_webhook_helper_test.go",
-    "line": 88,
+    "line": 91,
     "name": "TestParseBCSWebhook_Failed",
     "asserts": "failed -> bcs_update_failed with 'Failed (CODE:message)'"
    },
@@ -709,7 +660,7 @@
  },
  {
   "ac": "AC43",
-  "status": "covered",
+  "status": "partial",
   "functions": [
    {
     "repo": "rtdatacore",
@@ -754,7 +705,7 @@
    }
   ],
   "how_mm": "RT update ပြီးရင် rtutil က TICKET_COMPLETED ရေးပြီး BCS အောင်ပြီးသားဆို repo က FULLY_COMPLETED ပြောင်းသည်။ BCS result နောက်မှရောက်ပြီး အောင်ရင် TICKET_COMPLETED -> FULLY_COMPLETED၊ fail/skip ဆို TICKET_COMPLETED မှာ ကျန်ပြီး RT ကို ထပ်မထိ။",
-  "gap_mm": "",
-  "note_en": "TICKET_COMPLETED vs FULLY_COMPLETED in both orders (BCS before/after RT update) is asserted with sqlmock."
+  "gap_mm": "BCS skipped ဖြစ်ရင် run က TICKET_COMPLETED မှာ ကျန်ကြောင်း test မရှိ (RecordBCSResult test မှာ Failed ပဲ ရှိ)။ \"နောက်ထပ် RT update မလုပ်\" ဆိုတာကို ဘယ်နေရာမှာမှ မစစ်ဘူး။",
+  "note_en": "No test that a Skipped BCS leaves the run at TICKET_COMPLETED (RecordBCSResult covers Failed only); \"no further RT update\" is not checked anywhere."
  }
 ]

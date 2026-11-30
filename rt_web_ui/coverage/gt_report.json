@@ -1,60 +1,60 @@
-{"Time":"2026-11-28T15:22:32.33653654+06:30","Action":"start","Package":"git.frontiir.net/sa-dev/pipeline-report"}
-{"Time":"2026-11-28T15:22:32.348246604+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewWindow"}
-{"Time":"2026-11-28T15:22:32.348506875+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewWindow","Output":"=== RUN   TestNewWindow\n"}
-{"Time":"2026-11-28T15:22:32.348636127+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewWindow","Output":"--- PASS: TestNewWindow (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.348692986+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewWindow","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.348749666+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBucket"}
-{"Time":"2026-11-28T15:22:32.348784973+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBucket","Output":"=== RUN   TestBucket\n"}
-{"Time":"2026-11-28T15:22:32.348840133+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBucket","Output":"--- PASS: TestBucket (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.348889632+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBucket","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.348948363+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewLiveItem"}
-{"Time":"2026-11-28T15:22:32.348991149+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewLiveItem","Output":"=== RUN   TestNewLiveItem\n"}
-{"Time":"2026-11-28T15:22:32.349051878+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewLiveItem","Output":"--- PASS: TestNewLiveItem (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.349087274+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewLiveItem","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.349138989+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseFilter"}
-{"Time":"2026-11-28T15:22:32.349175633+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseFilter","Output":"=== RUN   TestParseFilter\n"}
-{"Time":"2026-11-28T15:22:32.349232508+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseFilter","Output":"--- PASS: TestParseFilter (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.349278423+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseFilter","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.34932023+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseManualCheck"}
-{"Time":"2026-11-28T15:22:32.349364716+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseManualCheck","Output":"=== RUN   TestNewSummaryResponseManualCheck\n"}
-{"Time":"2026-11-28T15:22:32.34941278+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseManualCheck","Output":"--- PASS: TestNewSummaryResponseManualCheck (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.349506596+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseManualCheck","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.349568279+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseSuccessSplit"}
-{"Time":"2026-11-28T15:22:32.34961184+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseSuccessSplit","Output":"=== RUN   TestNewSummaryResponseSuccessSplit\n"}
-{"Time":"2026-11-28T15:22:32.349672373+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseSuccessSplit","Output":"--- PASS: TestNewSummaryResponseSuccessSplit (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.349746096+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseSuccessSplit","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.349845518+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseCase"}
-{"Time":"2026-11-28T15:22:32.34989879+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseCase","Output":"=== RUN   TestParseCase\n"}
-{"Time":"2026-11-28T15:22:32.349960037+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseCase","Output":"--- PASS: TestParseCase (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.35001324+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseCase","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.350069598+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseConditions"}
-{"Time":"2026-11-28T15:22:32.350110925+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseConditions","Output":"=== RUN   TestCaseConditions\n"}
-{"Time":"2026-11-28T15:22:32.35016509+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseConditions","Output":"--- PASS: TestCaseConditions (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.350224488+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseConditions","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.350267732+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseTotal"}
-{"Time":"2026-11-28T15:22:32.350302289+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseTotal","Output":"=== RUN   TestCaseTotal\n"}
-{"Time":"2026-11-28T15:22:32.350351973+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseTotal","Output":"--- PASS: TestCaseTotal (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.350392185+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseTotal","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.350430139+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewRunItem"}
-{"Time":"2026-11-28T15:22:32.350502973+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewRunItem","Output":"=== RUN   TestNewRunItem\n"}
-{"Time":"2026-11-28T15:22:32.350580597+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewRunItem","Output":"--- PASS: TestNewRunItem (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.350623172+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewRunItem","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.350668877+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSPendingCondition"}
-{"Time":"2026-11-28T15:22:32.350708734+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSPendingCondition","Output":"=== RUN   TestBCSPendingCondition\n"}
-{"Time":"2026-11-28T15:22:32.350748546+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSPendingCondition","Output":"--- PASS: TestBCSPendingCondition (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.35079913+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSPendingCondition","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.350834227+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSNotSentCondition"}
-{"Time":"2026-11-28T15:22:32.350881725+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSNotSentCondition","Output":"=== RUN   TestBCSNotSentCondition\n"}
-{"Time":"2026-11-28T15:22:32.3509176+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSNotSentCondition","Output":"--- PASS: TestBCSNotSentCondition (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.350964158+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSNotSentCondition","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.351026842+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseWhere"}
-{"Time":"2026-11-28T15:22:32.351070074+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseWhere","Output":"=== RUN   TestCaseWhere\n"}
-{"Time":"2026-11-28T15:22:32.351114623+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseWhere","Output":"--- PASS: TestCaseWhere (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.351154088+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseWhere","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.351201404+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestInterpolateSQL"}
-{"Time":"2026-11-28T15:22:32.351235032+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestInterpolateSQL","Output":"=== RUN   TestInterpolateSQL\n"}
-{"Time":"2026-11-28T15:22:32.351284798+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestInterpolateSQL","Output":"--- PASS: TestInterpolateSQL (0.00s)\n"}
-{"Time":"2026-11-28T15:22:32.351316409+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestInterpolateSQL","Elapsed":0}
-{"Time":"2026-11-28T15:22:32.351362294+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Output":"PASS\n"}
-{"Time":"2026-11-28T15:22:32.351576673+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Output":"ok  \tgit.frontiir.net/sa-dev/pipeline-report\t0.014s\n"}
-{"Time":"2026-11-28T15:22:32.351648187+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Elapsed":0.015}
+{"Time":"2026-11-30T10:07:34.517159161+06:30","Action":"start","Package":"git.frontiir.net/sa-dev/pipeline-report"}
+{"Time":"2026-11-30T10:07:34.526995976+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewWindow"}
+{"Time":"2026-11-30T10:07:34.527196818+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewWindow","Output":"=== RUN   TestNewWindow\n"}
+{"Time":"2026-11-30T10:07:34.527277478+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewWindow","Output":"--- PASS: TestNewWindow (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.527321223+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewWindow","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.527356043+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBucket"}
+{"Time":"2026-11-30T10:07:34.527408752+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBucket","Output":"=== RUN   TestBucket\n"}
+{"Time":"2026-11-30T10:07:34.527449858+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBucket","Output":"--- PASS: TestBucket (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.527482904+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBucket","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.527508988+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewLiveItem"}
+{"Time":"2026-11-30T10:07:34.52754451+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewLiveItem","Output":"=== RUN   TestNewLiveItem\n"}
+{"Time":"2026-11-30T10:07:34.527590754+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewLiveItem","Output":"--- PASS: TestNewLiveItem (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.527631465+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewLiveItem","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.527671369+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseFilter"}
+{"Time":"2026-11-30T10:07:34.527703899+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseFilter","Output":"=== RUN   TestParseFilter\n"}
+{"Time":"2026-11-30T10:07:34.527732719+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseFilter","Output":"--- PASS: TestParseFilter (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.527762811+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseFilter","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.527848037+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseManualCheck"}
+{"Time":"2026-11-30T10:07:34.527874308+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseManualCheck","Output":"=== RUN   TestNewSummaryResponseManualCheck\n"}
+{"Time":"2026-11-30T10:07:34.527943086+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseManualCheck","Output":"--- PASS: TestNewSummaryResponseManualCheck (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.527981315+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseManualCheck","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.528013407+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseSuccessSplit"}
+{"Time":"2026-11-30T10:07:34.528039723+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseSuccessSplit","Output":"=== RUN   TestNewSummaryResponseSuccessSplit\n"}
+{"Time":"2026-11-30T10:07:34.528081503+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseSuccessSplit","Output":"--- PASS: TestNewSummaryResponseSuccessSplit (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.528126316+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewSummaryResponseSuccessSplit","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.528191404+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseCase"}
+{"Time":"2026-11-30T10:07:34.528230514+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseCase","Output":"=== RUN   TestParseCase\n"}
+{"Time":"2026-11-30T10:07:34.528264479+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseCase","Output":"--- PASS: TestParseCase (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.528299695+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestParseCase","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.528340403+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseConditions"}
+{"Time":"2026-11-30T10:07:34.528369275+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseConditions","Output":"=== RUN   TestCaseConditions\n"}
+{"Time":"2026-11-30T10:07:34.528409968+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseConditions","Output":"--- PASS: TestCaseConditions (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.52844235+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseConditions","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.528470027+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseTotal"}
+{"Time":"2026-11-30T10:07:34.528508655+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseTotal","Output":"=== RUN   TestCaseTotal\n"}
+{"Time":"2026-11-30T10:07:34.528547538+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseTotal","Output":"--- PASS: TestCaseTotal (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.528574062+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseTotal","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.528611123+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewRunItem"}
+{"Time":"2026-11-30T10:07:34.528636623+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewRunItem","Output":"=== RUN   TestNewRunItem\n"}
+{"Time":"2026-11-30T10:07:34.52866388+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewRunItem","Output":"--- PASS: TestNewRunItem (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.52872066+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestNewRunItem","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.528767785+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSPendingCondition"}
+{"Time":"2026-11-30T10:07:34.528830495+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSPendingCondition","Output":"=== RUN   TestBCSPendingCondition\n"}
+{"Time":"2026-11-30T10:07:34.528867698+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSPendingCondition","Output":"--- PASS: TestBCSPendingCondition (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.528906401+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSPendingCondition","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.528937905+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSNotSentCondition"}
+{"Time":"2026-11-30T10:07:34.528964172+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSNotSentCondition","Output":"=== RUN   TestBCSNotSentCondition\n"}
+{"Time":"2026-11-30T10:07:34.529002601+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSNotSentCondition","Output":"--- PASS: TestBCSNotSentCondition (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.529029025+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestBCSNotSentCondition","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.529076107+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseWhere"}
+{"Time":"2026-11-30T10:07:34.529107308+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseWhere","Output":"=== RUN   TestCaseWhere\n"}
+{"Time":"2026-11-30T10:07:34.529140533+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseWhere","Output":"--- PASS: TestCaseWhere (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.529177698+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestCaseWhere","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.529209015+06:30","Action":"run","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestInterpolateSQL"}
+{"Time":"2026-11-30T10:07:34.529242612+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestInterpolateSQL","Output":"=== RUN   TestInterpolateSQL\n"}
+{"Time":"2026-11-30T10:07:34.529274959+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestInterpolateSQL","Output":"--- PASS: TestInterpolateSQL (0.00s)\n"}
+{"Time":"2026-11-30T10:07:34.529325879+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Test":"TestInterpolateSQL","Elapsed":0}
+{"Time":"2026-11-30T10:07:34.529364405+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Output":"PASS\n"}
+{"Time":"2026-11-30T10:07:34.529559625+06:30","Action":"output","Package":"git.frontiir.net/sa-dev/pipeline-report","Output":"ok  \tgit.frontiir.net/sa-dev/pipeline-report\t0.012s\n"}
+{"Time":"2026-11-30T10:07:34.529651797+06:30","Action":"pass","Package":"git.frontiir.net/sa-dev/pipeline-report","Elapsed":0.013}

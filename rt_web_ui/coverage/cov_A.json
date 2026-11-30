@@ -26,28 +26,28 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 240,
+    "line": 241,
     "name": "TestEligibility_EligibleServiceTypes",
     "asserts": "MNet, MNet Plus, G2 Net, G2 Plus (and with spaces) reach Node-RED; mnet, MNET, G2Net, MNet Plus Pro, Fiber Business and empty end NOT_ELIGIBLE / service_type_not_eligible"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 158,
+    "line": 159,
     "name": "TestEligibility_EligibleRunContinuesToFetch",
     "asserts": "an MNet ticket in NOC with status new passes eligibility and Node-RED is called once"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 177,
+    "line": 178,
     "name": "TestEligibility_RuleFailureMakesRunNotEligible/service_type not eligible",
     "asserts": "'Fiber Business' and a missing service_type end NOT_ELIGIBLE with service_type_not_eligible"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 138,
+    "line": 139,
     "name": "TestEligibility_ConfigLoadsRulesFromMainJSON",
     "asserts": "main.json has the 4 rules in order and enabled (does not check the IN list values)"
    }
@@ -77,16 +77,9 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 177,
+    "line": 178,
     "name": "TestEligibility_RuleFailureMakesRunNotEligible/opi_site_code has a value",
     "asserts": "opi_site_code 'OPI-01' -> NOT_ELIGIBLE, event opi_site_code_present, reason 'OPI Site Code has Value', Node-RED not called"
-   },
-   {
-    "repo": "noc_automation",
-    "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 237,
-    "name": "TestEligibility_DisabledRuleIsSkipped",
-    "asserts": "with the OPI rule disabled the same ticket proceeds (rule is what blocks it)"
    }
   ],
   "how_mm": "opi_site_code မှာ တန်ဖိုးရှိရင် OPI customer လို့ ယူပြီး \"OPI Site Code empty\" rule က run ကို NOT_ELIGIBLE လုပ်တယ်။",
@@ -126,14 +119,14 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 177,
+    "line": 178,
     "name": "TestEligibility_RuleFailureMakesRunNotEligible/cpe_id missing",
     "asserts": "empty cpe_id -> NOT_ELIGIBLE, event cpe_or_local_service_id_missing, reason 'CPE or Local Service ID missing', detail names the rule"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 177,
+    "line": 178,
     "name": "TestEligibility_RuleFailureMakesRunNotEligible/local_service_id missing",
     "asserts": "missing local_service_id -> same NOT_ELIGIBLE event and reason, Node-RED not called"
    }
@@ -169,21 +162,21 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 226,
+    "line": 227,
     "name": "TestEligibility_EligibleTicketStatuses",
     "asserts": "new, NEW, in_progress, reopen, re-open, Re-Open-2 are all eligible"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 177,
+    "line": 178,
     "name": "TestEligibility_RuleFailureMakesRunNotEligible/status resolved",
     "asserts": "status 'resolved' -> NOT_ELIGIBLE with ticket_status_not_eligible"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 138,
+    "line": 139,
     "name": "TestEligibility_ConfigLoadsRulesFromMainJSON",
     "asserts": "the status rule's MATCHES regex is compiled at load"
    }
@@ -243,7 +236,7 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_evaluated_record_test.go",
-    "line": 67,
+    "line": 69,
     "name": "TestRecord_WorkflowEvaluatedKeepsResponseAndDecision",
     "asserts": "WORKFLOW_EVALUATED detail holds the whole Node-RED response and the workflow decision; the run gets the decision name (final_message), target queue, remote-resolved flag, ONU serial, OLT, CA1 and uplink"
    },
@@ -264,21 +257,21 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 158,
+    "line": 159,
     "name": "TestEligibility_EligibleRunContinuesToFetch",
     "asserts": "run is created '' -> RECEIVED before the pipeline runs"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 177,
+    "line": 178,
     "name": "TestEligibility_RuleFailureMakesRunNotEligible",
     "asserts": "NOT_ELIGIBLE transition carries event, reason and a detail naming the rule"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-    "line": 93,
+    "line": 104,
     "name": "TestGuard_PublishPathIsGuardedAtEveryStep",
     "asserts": "states recorded FETCHING_CPE_STATUS -> WORKFLOW_EVALUATED -> PUBLISHED"
    },
@@ -341,79 +334,58 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_fetch_test.go",
-    "line": 79,
+    "line": 77,
     "name": "TestFetchCPEStatus_DecodesEverySection",
     "asserts": "GET /api/v1/cpe/{cpe_id} with x-api-key; CPE, CA1, OLT, Uplink, ONU (serial, phase state, RX power, 8 flags) and Node-RED errors decoded from a real-shaped response"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_fetch_test.go",
-    "line": 147,
+    "line": 143,
     "name": "TestFetchCPEStatus_UnknownCPEIsNotRetried",
     "asserts": "404 returns ERR_CPE_NOT_FOUND after one call"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_fetch_test.go",
-    "line": 159,
+    "line": 155,
     "name": "TestFetchCPEStatus_RetriesUntilAnAnswer",
     "asserts": "500 and cut-off JSON are retried; the third answer is returned"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_fetch_test.go",
-    "line": 175,
+    "line": 171,
     "name": "TestFetchCPEStatus_GivesUpAfterMaxRetries",
     "asserts": "500, 502 and broken JSON give a retryable error after NODE_RED_MAX_RETRIES calls"
    },
    {
     "repo": "noc_automation",
-    "file": "NocAutomationCodeMerge/noc_automation/frontiir/response/normalize_response_test.go",
-    "line": 13,
+    "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/normalize_response_test.go",
+    "line": 14,
     "name": "TestNormalizeNodeRedResponse",
     "asserts": "statuses lower-cased, ONU flags, RX power, errors and the ticket's custom fields (trimmed CPE ID, tags list) mapped for the engine"
    },
    {
     "repo": "noc_automation",
-    "file": "NocAutomationCodeMerge/noc_automation/frontiir/response/normalize_response_test.go",
-    "line": 84,
+    "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/normalize_response_test.go",
+    "line": 87,
     "name": "TestNormalizeNodeRedResponse_EmptyInput",
     "asserts": "empty Node-RED sections and no custom fields give empty values"
    },
    {
     "repo": "noc_automation",
-    "file": "NocAutomationCodeMerge/noc_automation/frontiir/response/normalize_response_test.go",
-    "line": 94,
+    "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/normalize_response_test.go",
+    "line": 97,
     "name": "TestNormalizeNodeRedResponse_SingleTag",
     "asserts": "a single tag string becomes a one-item list"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 158,
+    "line": 159,
     "name": "TestEligibility_EligibleRunContinuesToFetch",
     "asserts": "eligible run moves to FETCHING_CPE_STATUS and calls Node-RED once (fake client)"
-   },
-   {
-    "repo": "noc_automation",
-    "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_service_test.go",
-    "line": 82,
-    "name": "TestNodeRedLimit",
-    "asserts": "httptest Node-RED: 50 fetches succeed with at most 8 in flight (response body is empty data)"
-   },
-   {
-    "repo": "noc_automation",
-    "file": "NocAutomationCodeMerge/noc_automation/frontiir/services/node_red_service_test.go",
-    "line": 115,
-    "name": "TestNodeRedSleepFreesSlot",
-    "asserts": "a failed fetch is retried and succeeds"
-   },
-   {
-    "repo": "noc_automation",
-    "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/remote_resolve_guard_test.go",
-    "line": 157,
-    "name": "TestGuard_FetchFailureSchedulesRetryFromFetching",
-    "asserts": "a fetch error schedules a CPE fetch retry"
    }
   ],
   "how_mm": "Eligible ဖြစ်ရင် fetchCPEStatus က Node-RED GET /api/v1/cpe/{cpe_id} ကို retry နဲ့ ခေါ်ပြီး NormalizeNodeRedResponse က OLT/CA1/Uplink/ONU data ကို workflow engine အတွက် ပြောင်းတယ်။",
@@ -459,9 +431,16 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 327,
+    "line": 326,
     "name": "TestRules_RemoteResolveDefault",
     "asserts": "healthy ticket: Customer Support, Resolved, is_remote_resolved, Remote Resolve fields, comment, resolution description fallback and override"
+   },
+   {
+    "repo": "rtutil",
+    "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
+    "name": "TestProcessTicket_StatusPerDecision",
+    "asserts": "status: a Remote Resolve decision resolves the ticket (New/In_Progress -> Resolved, ReOpen-N -> Resolved-(N+1)) (RT HTTP fake)",
+    "line": 136
    }
   ],
   "how_mm": "Network နဲ့ category rule တစ်ခုမှ မကိုက်ရင် category_type_workflow ရဲ့ final_action (Customer Support, Resolved, Remote Resolve fields, comment) ကို ယူတယ်။ rtutil က is_remote_resolved ကြည့်ပြီး status ကို Resolved (Re-Open ဆို Resolved-2 ...) ပြောင်းတယ်။",
@@ -495,14 +474,14 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 366,
+    "line": 365,
     "name": "TestRules_CategoryRulesGatedByNetwork",
     "asserts": "network rule wins over 4 matching category rules and history is never looked up"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 187,
+    "line": 186,
     "name": "TestRules_NetworkRules",
     "asserts": "every network decision makes no history lookup"
    }
@@ -538,7 +517,7 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 394,
+    "line": 393,
     "name": "TestRules_FirstMatchDecides",
     "asserts": "16 pairs of neighbouring rules: the earlier rule in the config decides"
    }
@@ -586,9 +565,9 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/workflow_engine_rules_test.go",
-    "line": 172,
-    "name": "checkRoute (TestRules_NetworkRules / CategoryRules)",
-    "asserts": "every routing rule sends is_remote_resolved = false"
+    "line": 186,
+    "name": "TestRules_NetworkRules",
+    "asserts": "through its checkRoute helper: every routing rule sends is_remote_resolved = false (no status)"
    },
    {
     "repo": "noc_automation",
@@ -607,21 +586,21 @@
    {
     "repo": "rtutil",
     "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-    "line": 135,
+    "line": 136,
     "name": "TestProcessTicket_StatusPerDecision",
     "asserts": "fake RT: routing rule / onu_error_event: New→In_Progress, In_Progress / Re-Open(-N) unchanged (PUT without Status); Remote Resolve: New→In_Progress→Resolved, In_Progress→Resolved, Re-Open(-N)→Resolved-(N+1)"
    },
    {
     "repo": "rtutil",
     "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-    "line": 187,
+    "line": 188,
     "name": "TestProcessTicket_RemoteResolveSkipsClosedStatuses",
     "asserts": "Remote Resolve on Pending/Resolved/Cancelled/Closed: skipped, no PUT; a routed ticket in those states is updated and keeps its status"
    },
    {
     "repo": "rtutil",
     "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-    "line": 218,
+    "line": 219,
     "name": "TestProcessTicket_QueueMovedBySomeone",
     "asserts": "queue moved by someone: no queue/field update; a New ticket is still put In_Progress (agreed), other statuses untouched"
    }
@@ -704,7 +683,7 @@
    {
     "repo": "rtutil",
     "file": "NocAutomationCodeMerge/remote-resolved-queue-transfer/internal/services/rtrest2/ticket_status_test.go",
-    "line": 321,
+    "line": 327,
     "name": "TestProcessTicket_AddsDecisionComment",
     "asserts": "RT gets one PUT with the target queue and custom fields, then one HTML comment: the decision message + <!-- rr:run_id --> marker"
    }
@@ -752,7 +731,7 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 271,
+    "line": 317,
     "name": "TestCheckTicket_AlreadyProcessedRecordsFinishedRun",
     "asserts": "a processed run found -> ERR_ALREADY_PROCESSED, look-back is 24h (23-25h), no pipeline started"
    },
@@ -802,14 +781,14 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 376,
+    "line": 377,
     "name": "TestCheckTicket_ProcessedAgainAfter24Hours",
     "asserts": "with a repo that compares completed_at >= since like the SQL: a run completed 24h01m or 3 days ago -> processed again (nothing written); 23h59m ago -> ALREADY_PROCESSED; the check looks back exactly now - 24h (main.json window)"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 258,
+    "line": 304,
     "name": "TestCheckTicket_EligibleTicketPasses",
     "asserts": "no processed run returned -> CheckTicket passes and nothing is written"
    },
@@ -859,14 +838,14 @@
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 271,
+    "line": 317,
     "name": "TestCheckTicket_AlreadyProcessedRecordsFinishedRun",
     "asserts": "new finished run '' -> ALREADY_PROCESSED, event already_processed, reason 'Ticket already processed within 24 hours by run earlier-run;', snapshot kept"
    },
    {
     "repo": "noc_automation",
     "file": "NocAutomationCodeMerge/noc_automation/frontiir/tests/unit/eligibility_test.go",
-    "line": 312,
+    "line": 416,
     "name": "TestCheckTicket_AlreadyProcessedInsertFailureStillSkips",
     "asserts": "skip still happens if the record insert fails"
    },
