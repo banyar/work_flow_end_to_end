@@ -107,10 +107,13 @@ func caseADM02(t *T) {
 	n := t.BCSStarts(r.CPEID, t0)
 	t.Check(n == 0, "Peppermint mock received %d BCS request(s) (0 expected)", n)
 
-	t.Log("— RT got the evaluated status and message")
+	t.Log("— RT got the status rtutil decides and the workflow's message")
 	d := t.Decision(run)
 	rt := t.Ticket(tk)
-	t.Check(d.Status != "" && sameStatus(rt.Status, d.Status), "RT status %q = the workflow's status %q", rt.Status, d.Status)
+	// AC36: the workflow sends no status; rtutil decides it. A routing
+	// decision moves a New ticket to In_Progress and leaves any other status.
+	t.Check(d.Status == "", "the workflow's decision carries no status (%q): rtutil decides it", d.Status)
+	t.Check(sameStatus(rt.Status, "In_Progress"), "RT status %q = In_Progress (the ticket was New; a routing decision keeps it in progress)", rt.Status)
 	got, want := plainText(t.CommentText(tk, runMarker(run))), plainText(d.Comment)
 	t.Check(want != "" && got == want, "RT comment = the workflow's message\n   RT:       %q\n   workflow: %q", got, want)
 

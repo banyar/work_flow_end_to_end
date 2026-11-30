@@ -170,8 +170,8 @@ var caseFlows = map[string][]flowGroup{
 	},
 	"ADM-02": {
 		testGroup(stSubmit("30_transferred_ca1_broken (CRIT30)"),
-			st("Run ပြီးရင် API ရဲ့ workflow_evaluated event ထဲက ဆုံးဖြတ်ချက် (status၊ comment) ကို RT ticket ရဲ့ status နဲ့ comment စာသားနဲ့ တိုက်စစ်ပါတယ်။ ပြီးရင် pipeline_report API ကို မေးပါတယ်။",
-				"When the run ends, compares the decision in the API's workflow_evaluated event (status, comment) with the RT ticket's status and comment text, then asks the pipeline_report API.", "", "")),
+			st("Run ပြီးရင် API ရဲ့ workflow_evaluated event ထဲက ဆုံးဖြတ်ချက်မှာ status မပါကြောင်း (status ကို rtutil က ဆုံးဖြတ်တယ်၊ AC36)၊ RT ticket က In_Progress ဖြစ်ကြောင်း၊ comment စာသား ကိုက်ကြောင်း စစ်ပါတယ်။ ပြီးရင် pipeline_report API ကို မေးပါတယ်။",
+				"When the run ends, checks that the decision in the API's workflow_evaluated event carries no status (rtutil decides it, AC36), that the RT ticket is In_Progress and that its comment text matches; then asks the pipeline_report API.", "", "")),
 		apiGroup(transferred()...),
 		rtutilGroup(stConsume, stRTUpdate("Passive-Infra"),
 			st("BCS ကို မခေါ်ပါဘူး: else if isKafkaTicket && kafkaTicket.IsRemoteResolved {။ IsRemoteResolved က false မို့ BCS block ထဲ မဝင်ပါဘူး။",
