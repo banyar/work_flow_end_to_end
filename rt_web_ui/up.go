@@ -454,7 +454,8 @@ func (o *upOptions) startBackground(b background) (string, error) {
 	bin := filepath.Join(o.runDir, b.name)
 	build := exec.Command("go", "build", "-o", bin, b.pkg)
 	build.Dir = b.srcDir
-	build.Env = append(os.Environ(), b.env...)
+	workEnv := goWorkEnv(b.srcDir)
+	build.Env = append(append(os.Environ(), b.env...), workEnv...)
 	if out, err := build.CombinedOutput(); err != nil {
 		return "", fmt.Errorf("go build failed in %s:\n%s", b.srcDir, indent(out))
 	}
@@ -465,6 +466,9 @@ func (o *upOptions) startBackground(b background) (string, error) {
 	}
 	defer logFile.Close()
 	fmt.Fprintf(logFile, "\n=== %s started by make up at %s ===\n", b.name, time.Now().Format(time.RFC3339))
+	if len(workEnv) > 0 {
+		fmt.Fprintf(logFile, "=== built with GOWORK=off: the go.work in %s names a module folder this machine does not have ===\n", b.srcDir)
+	}
 	cmd := exec.Command(bin, b.args...)
 	cmd.Dir = b.workDir
 	cmd.Env = append(os.Environ(), b.env...)
@@ -674,4 +678,57 @@ func indent(b []byte) string {
 func lastLine(b []byte) string {
 	lines := strings.Split(strings.TrimSpace(string(b)), "\n")
 	return lines[len(lines)-1]
+}
+
+// goWorkEnv is the extra build environment for a service in dir: GOWORK=off
+// when the go.work that applies there names a module folder that does not
+// exist on this machine. A go.work is laid out for one checkout (rtutil's
+// says ../rtdatacore, which here is ../../rtdatacore), and with a missing
+// folder go build fails before it starts. With GOWORK=off the build uses the
+// versions go.mod pins instead.
+func goWorkEnv(dir string) []string {
+	cmd := exec.Command("go", "env", "GOWORK")
+	cmd.Dir = dir
+	out, err := cmd.Output()
+	work := strings.TrimSpace(string(out))
+	if err != nil || work == "" || work == "off" {
+		return nil
+	}
+	data, err := os.ReadFile(work)
+	if err != nil {
+		return nil
+	}
+	for _, use := range goWorkUses(string(data)) {
+		if !filepath.IsAbs(use) {
+			use = filepath.Join(filepath.Dir(work), use)
+		}
+		if st, err := os.Stat(use); err != nil || !st.IsDir() {
+			return []string{"GOWORK=off"}
+		}
+	}
+	return nil
+}
+
+// goWorkUses lists the module folders of a go.work's use directives, in the
+// block form "use ( a b )" and the one-line form "use a".
+func goWorkUses(data string) []string {
+	var uses []string
+	inBlock := false
+	for _, line := range strings.Split(data, "\n") {
+		line = strings.TrimSpace(line)
+		if i := strings.Index(line, "//"); i >= 0 {
+			line = strings.TrimSpace(line[:i])
+		}
+		switch {
+		case inBlock && line == ")":
+			inBlock = false
+		case inBlock && line != "":
+			uses = append(uses, strings.Trim(line, `"`))
+		case line == "use (" || line == "use(":
+			inBlock = true
+		case strings.HasPrefix(line, "use "):
+			uses = append(uses, strings.Trim(strings.TrimSpace(strings.TrimPrefix(line, "use ")), `"`))
+		}
+	}
+	return uses
 }
