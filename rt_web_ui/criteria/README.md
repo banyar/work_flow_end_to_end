@@ -12,7 +12,7 @@ Pipeline report ([pipeline_report](../../pipeline_report/README.md)) ၏ card / 
 
 1. **rt_web_ui gate များ** — ticket JSON ကိုသာ ကြည့်သည်။ Fail ဖြစ်ပါက `NOT_ELIGIBLE` (Not eligible card)။
 2. **noc_automation workflow** ([remote_resolve_workflow_engine.json](../../../NocAutomationCodeMerge/noc_automation/remote_resolve_workflow_engine.json)) — Node-RED CPE status ကို `network_good_workflow` → `category_type_workflow` → `final_action` အစီအစဉ်ဖြင့် စစ်ပြီး **ပထမဆုံး ကိုက်သော step** ၏ queue ကို ယူသည်။ ထို့ကြောင့် criteria တစ်ခုချင်းစီတွင် field **တစ်ခု (သို့ နှစ်ခု)** သာ ပြောင်းထားပြီး ကျန် field များသည် "all good" အတိုင်း ဖြစ်သည်။
-3. Category rule များသည် ticket ၏ custom field (`program`, `ticket_problem`, `tags`, `root_cause`, `plan_start_date`) ကို တိုက်ရိုက် ဖတ်သည် (case-sensitive)။ ဤ folder ၏ ticket များ (`root_cause: "2.4G Interference"`, `ticket_problem: "Unstable Connection"`, `tags: ["test-Tag"]`, `plan_start_date: "2025-07-14"`, `program` မပါ) သည် မည်သည့် category rule နှင့်မှ မကိုက်ပါ။ Field မပါလျှင် rule သည် ကိုက်ခြင်း မရှိ (SKIP)။
+3. Category rule များသည် ticket ၏ custom field (`program`, `ticket_problem`, `tags`, `root_cause`, `plan_start_date`) ကို တိုက်ရိုက် ဖတ်သည် (case-sensitive)။ ဤ folder ၏ ticket များ (`root_cause: "2.4G Interference"`, `ticket_problem: "Unstable Connection"`, `tags: ["test-Tag"]`, `plan_start_date: "2025-07-14"`, `program: "Home"`) သည် မည်သည့် category rule နှင့်မှ မကိုက်ပါ။ Field မပါလျှင် rule သည် ကိုက်ခြင်း မရှိ (SKIP)။
 4. Node-RED contract (noc_automation `10e7f90`): `GET {NODE_RED_BASE_URL}/api/v1/cpe/{cpe_id}`၊ `cpe_id` သည် `^[A-Za-z0-9]+$` ဖြစ်ရမည် (`-` ပါလျှင် HTTP မခေါ်ဘဲ `FAILED_PERMANENT` · `cpe_invalid_request`)၊ `onu.24h_onu_usage_gb` သည် number (string မဟုတ်)။ ထို့ကြောင့် mock id များသည် `CRIT<number>` ဖြစ်သည် (ယခင် `CRIT-<number>`)။
 
 ## Criteria list
@@ -25,7 +25,7 @@ Pipeline report ([pipeline_report](../../pipeline_report/README.md)) ၏ card / 
 | [`02_not_eligible_cpe_missing.json`](tickets/02_not_eligible_cpe_missing.json) | cpe_id ဗလာ | `cpe_or_local_service_id_missing` | `custom_fields.cpe_id: ""` |
 | [`03_not_eligible_opi.json`](tickets/03_not_eligible_opi.json) | OPI customer | `opi_customer_excluded` | `custom_fields.opi_site_code: "HMHY"` |
 | [`04_not_eligible_service_type.json`](tickets/04_not_eligible_service_type.json) | Service type eligible မဟုတ် | `service_type_not_eligible` | `custom_fields.service_type: "Other"` |
-| [`05_not_eligible_ticket_status.json`](tickets/05_not_eligible_ticket_status.json) | Ticket status allowed list ထဲ မပါ | `ticket_status_not_allowed` | `status: "Resolved"` |
+| [`05_not_eligible_ticket_status.json`](tickets/05_not_eligible_ticket_status.json) | Ticket status allowed list ထဲ မပါ | `ticket_status_not_allowed` | `status: "resolved"` |
 
 ### Success (Node-RED CPE status ပြင် — ticket တွင် `cpe_id` သာ ပြောင်း)
 

@@ -122,7 +122,7 @@ make send ENV=../../NocAutomationCodeMerge/noc_automation/.env   # noc_automatio
 |---|---|
 | Input | `--file` (ticket JSON, `-` = stdin)။ `--set` ဖြင့် `queue=…` / `custom_fields.<key>=…` ကို override လုပ်နိုင်သည် |
 | `run_id` | `--run-id` မပေးလျှင် UUIDv4 အသစ်ထုတ်သည် (UUID format မဟုတ်လျှင် exit 3) |
-| Sample | `ticket_valid.json` (gate အားလုံး pass), `not_eligible.json` (Service Type `FR-Biz` + OPI `HMHY`)၊ report criteria sample (§0.4) |
+| Sample | `ticket_valid.json` (gate အားလုံး pass), `not_eligible.json` (OPI `HMHY` ကြောင့် `opi_customer_excluded` gate မှာ fail၊ Service Type `FR-Biz` လည်း eligible မဟုတ်)၊ report criteria sample (§0.4) |
 | Config | `--env` file (default `.env`)၊ process env က file ထက် ဦးစားပေး။ Load လုပ်ပြီး config ကို stderr တွင် ပြသည် (token / DB password ကို `****` ဖြင့် ဖုံး) |
 | Exit code | `0` accepted · `1` not eligible · `2` API rejected / unreachable · `3` usage / config / DB error |
 
